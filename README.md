@@ -9,3 +9,7 @@ No build step. Deploy on Vercel with the "Other" framework preset and the projec
 
 ## Before launch
 - Enquiry form posts to Formspree form `mwlozkyb`
+
+## Portfolio assets
+- `assets/work/*.webp`: project screenshots (1600×1000). Dashboards use invented demo data only.
+- `docs/` holds unpublished drafts (excluded from deploys by `.vercelignore`).

@@ -3,192 +3,326 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spruce Studio | Website redesigns for Victorian businesses</title>
-<meta name="description" content="Spruce Studio redesigns your business website first and shows it to you before you pay. Web design for Melbourne, Geelong and regional Victoria.">
-<meta property="og:title" content="Spruce Studio | We redesign your website first. You decide after.">
-<meta property="og:description" content="A modern version of your business website, built before you pay anything. Melbourne, Geelong and regional Victoria.">
+<title>Spruce Studio | Websites, redesigns and custom web apps in Victoria</title>
+<meta name="description" content="Spruce Studio designs and builds websites, redesigns outdated ones, and builds custom web applications such as booking systems, queue management and admin dashboards. Melbourne, Geelong and regional Victoria.">
+<link rel="canonical" href="https://www.sprucestudio.com.au/">
+<meta property="og:site_name" content="Spruce Studio">
+<meta property="og:title" content="Spruce Studio | Beautiful websites. Smarter business systems.">
+<meta property="og:description" content="New websites, website redesigns and custom web applications, from booking systems to admin dashboards. Built in Victoria.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://sprucestudio.com.au/">
+<meta property="og:url" content="https://www.sprucestudio.com.au/">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Spruce Studio | Beautiful websites. Smarter business systems.">
+<meta name="twitter:description" content="New websites, website redesigns and custom web applications, from booking systems to admin dashboards.">
 <meta name="theme-color" content="#C8F03C">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='10' fill='%23C8F03C'/%3E%3Cpath d='M17 6 L24 15 H20.5 L26 23 H8 L13.5 15 H10 Z' fill='%23141A16'/%3E%3Crect x='15.5' y='23' width='3' height='5' fill='%23141A16'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/work/labsight-dashboard.webp" fetchpriority="high">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Spruce Studio","url":"https://sprucestudio.com.au/","email":"hello@sprucestudio.com.au","description":"Website redesigns for small businesses in Melbourne, Geelong and regional Victoria.","areaServed":["Melbourne","Geelong","Victoria, Australia"],"address":{"@type":"PostalAddress","addressLocality":"Melbourne","addressRegion":"VIC","addressCountry":"AU"},"priceRange":"$$"}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Spruce Studio","url":"https://www.sprucestudio.com.au/","email":"hello@sprucestudio.com.au","description":"Website design and development, website redesigns and custom web applications for businesses in Melbourne, Geelong and regional Victoria.","areaServed":["Melbourne","Geelong","Victoria, Australia"],"address":{"@type":"PostalAddress","addressLocality":"Melbourne","addressRegion":"VIC","addressCountry":"AU"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website design and development","description":"Brand-new, responsive websites built from scratch."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website redesign","description":"A redesigned version of an existing business website, shown before payment."},"price":"999","priceCurrency":"AUD"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom web applications","description":"Booking and reservation systems, appointment and queue management, admin dashboards, inventory and operational workflows."}}]}}
 </script>
 <style>
 :root{
-  --lime:#C8F03C; --ink:#141A16; --ink-2:#3A453D; --muted:#4A524C;
+  --lime:#C8F03C; --lime-soft:#EEF9C8; --ink:#141A16; --ink-2:#3A453D; --muted:#4A524C;
   --paper:#F7F8F3; --white:#FFFFFF; --line:#E1E5DA; --line-2:#D5DACE;
   --shadow-sm:0 1px 2px rgba(20,26,22,.05),0 6px 18px rgba(20,26,22,.06);
   --shadow-md:0 2px 4px rgba(20,26,22,.06),0 16px 36px rgba(20,26,22,.10);
+  --shadow-lg:0 4px 10px rgba(20,26,22,.06),0 30px 60px rgba(20,26,22,.14);
   --ease:cubic-bezier(.2,.7,.2,1);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.display{font-family:'Bricolage Grotesque',system-ui,sans-serif;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,h4{font-family:'Bricolage Grotesque',system-ui,sans-serif;margin:0;text-wrap:balance}
 p{margin:0}
 a{color:var(--ink)}
 img,svg{display:block}
+img{max-width:100%;height:auto}
 .wrap{max-width:1240px;margin:0 auto;padding:0 32px}
 .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;z-index:100}
 .skip:focus{left:8px}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
 
 /* Buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:600;font-size:17px;padding:16px 28px;border-radius:999px;text-decoration:none;cursor:pointer;border:1.5px solid var(--ink);transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:600;font-size:17px;min-height:48px;padding:14px 26px;border-radius:999px;text-decoration:none;cursor:pointer;border:1.5px solid var(--ink);transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .2s;white-space:nowrap}
 .btn-dark{background:var(--ink);color:#fff}
 .btn-light{background:#fff;color:var(--ink)}
+.btn-lime{background:var(--lime);color:var(--ink)}
 .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,26,22,.18)}
 .btn:active{transform:translateY(0);box-shadow:none}
 .btn .arrow{transition:transform .25s var(--ease)}
 .btn:hover .arrow{transform:translateX(3px)}
+.link{font-weight:600;text-decoration:none;background:linear-gradient(var(--lime),var(--lime)) 0 100%/100% 3px no-repeat;padding-bottom:2px;transition:background-size .3s var(--ease)}
+.link:hover{background-size:100% 100%}
 
 /* Header */
-header{position:sticky;top:0;z-index:50;background:rgba(247,248,243,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #E3E7DC}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+header.site{position:sticky;top:0;z-index:50;background:rgba(247,248,243,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #E3E7DC}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;letter-spacing:-.02em}
 .brand svg{transition:transform .35s var(--ease)}
 .brand:hover svg{transform:rotate(-8deg) scale(1.06)}
-.nav-links{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:500}
+.nav-links{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}
 .nav-links a:not(.btn){color:var(--ink-2);text-decoration:none;background:linear-gradient(var(--lime),var(--lime)) 0 100%/0 3px no-repeat;padding:4px 0;transition:background-size .3s var(--ease),color .2s}
 .nav-links a:not(.btn):hover{color:var(--ink);background-size:100% 3px}
-.nav-links .btn{font-size:15px;padding:11px 20px}
-.menu-btn{display:none;font:inherit;font-weight:600;background:#fff;border:1.5px solid var(--ink);border-radius:999px;padding:10px 16px;cursor:pointer}
-@media (max-width:820px){
-  .menu-btn{display:inline-flex}
+.nav-links .btn{font-size:15px;min-height:44px;padding:10px 20px}
+.menu-btn{display:none;font:inherit;font-weight:600;background:#fff;border:1.5px solid var(--ink);border-radius:999px;min-height:44px;padding:8px 18px;cursor:pointer}
+@media (max-width:900px){
+  .menu-btn{display:inline-flex;align-items:center}
   .nav{flex-wrap:wrap}
-  .nav-links{display:none;width:100%;flex-direction:column;align-items:stretch;gap:4px;padding:8px 0 4px}
+  .nav-links{display:none;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px}
   .nav-links.open{display:flex}
   .nav-links a:not(.btn){padding:12px 4px;font-size:17px}
   .nav-links .btn{margin-top:8px}
 }
 
 /* Hero */
-.hero{padding:64px 0 104px;overflow:hidden}
-.hero-grid{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
-.hero-copy{flex:1 1 440px;min-width:0}
-.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #DDE2D6;color:var(--ink-2);font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;margin-bottom:22px}
+.hero{padding:72px 0 96px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #DDE2D6;color:var(--ink-2);font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;margin-bottom:24px}
 .pill .dot{width:8px;height:8px;border-radius:50%;background:#6BA81E}
-h1{font-size:clamp(44px,6vw,80px);line-height:1.02;letter-spacing:-.035em;font-weight:800}
+h1{font-size:clamp(42px,5.2vw,70px);line-height:1.02;letter-spacing:-.035em;font-weight:800}
 .mark{background:var(--lime);padding:0 .12em;border-radius:.14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.lead{margin-top:28px;font-size:19px;line-height:1.55;color:var(--muted);max-width:520px}
-.cta-row{margin-top:36px;display:flex;flex-wrap:wrap;gap:14px}
+.lead{margin-top:26px;font-size:19px;line-height:1.55;color:var(--muted);max-width:540px}
+.cta-row{margin-top:34px;display:flex;flex-wrap:wrap;gap:14px}
+.hero-note{margin-top:22px;font-size:14px;color:var(--muted)}
+.hero-note a{color:var(--ink);font-weight:600}
 
-.compare{flex:1 1 520px;min-width:0;position:relative}
-.blob{position:absolute;right:-60px;top:30px;width:420px;height:420px;border-radius:50%;background:var(--lime)}
-.compare-inner{position:relative}
+.hero-visual{position:relative;padding:10px 0 70px 0}
+.blob{position:absolute;right:-90px;top:-20px;width:460px;height:460px;border-radius:50%;background:var(--lime);z-index:0}
+.frame{position:relative;background:#fff;border:1.5px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.frame .bar{display:flex;align-items:center;gap:6px;padding:9px 14px;background:#F0F2EC;border-bottom:1.5px solid var(--ink)}
+.frame .bar i{width:9px;height:9px;border-radius:50%;background:var(--ink)}
+.frame .bar span{margin-left:10px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:#fff;border:1px solid var(--line-2);border-radius:6px;padding:3px 10px;font-size:11.5px;color:var(--ink-2)}
+.frame img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left}
+.hero-visual .main{z-index:1;transform:rotate(1deg);transition:transform .45s var(--ease)}
+.hero-visual .float{position:absolute;z-index:2;left:-34px;bottom:0;width:56%;transform:rotate(-2.5deg);transition:transform .45s var(--ease)}
+.hero-visual:hover .main{transform:rotate(0) translateY(-4px)}
+.hero-visual:hover .float{transform:rotate(-1deg) translateY(-6px)}
+.shot-caption{position:absolute;z-index:3;right:6px;bottom:18px;background:#fff;border:1px solid var(--line-2);border-radius:999px;padding:6px 12px;font-size:12.5px;color:var(--ink-2);box-shadow:var(--shadow-sm)}
+@media (max-width:1000px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:48px}
+  .hero-visual{max-width:680px}
+}
+
+/* Strip */
+.strip{background:var(--lime);border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);padding:20px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px;font-weight:600;font-size:17px}
+
+/* Sections */
+section.block{padding:112px 0}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+h2{margin:12px 0 18px;font-size:clamp(34px,4.2vw,54px);line-height:1.05;letter-spacing:-.03em;max-width:820px}
+.section-lead{font-size:18px;line-height:1.6;color:var(--muted);max-width:640px;margin-bottom:56px}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+
+/* Cards */
+.card{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:34px;box-shadow:var(--shadow-sm);transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:var(--line-2)}
+.card.feature{background:var(--lime);border-color:var(--ink)}
+.card p{font-size:16px;line-height:1.6;color:var(--muted)}
+.card.feature p{color:var(--ink)}
+
+/* Services */
+.service{display:flex;flex-direction:column;gap:14px}
+.service .ico{width:52px;height:52px;border-radius:16px;background:var(--lime);border:1.5px solid var(--ink);display:flex;align-items:center;justify-content:center;transition:transform .35s var(--ease)}
+.service.feature .ico{background:#fff}
+.service:hover .ico{transform:rotate(-6deg) scale(1.05)}
+.service h3{margin-top:8px;font-size:26px;letter-spacing:-.02em}
+.service ul{list-style:none;margin:4px 0 0;padding:16px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:9px;font-size:15px;line-height:1.45}
+.service.feature ul{border-top-color:rgba(20,26,22,.25)}
+.service li{display:flex;gap:10px;align-items:flex-start}
+.service li svg{flex:none;margin-top:2px}
+.service .price-tag{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;letter-spacing:-.01em;margin-top:auto;padding-top:10px}
+.service .actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.service .btn{font-size:15px;min-height:44px;padding:10px 20px}
+
+/* Work */
+.case{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
+.case:first-of-type{border-top:0;padding-top:8px}
+.case.flip .case-media{order:2}
+.case-media{position:relative}
+.case-media .frame{transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.case-media:hover .frame{transform:translateY(-6px);box-shadow:0 6px 14px rgba(20,26,22,.08),0 40px 70px rgba(20,26,22,.16)}
+.case-media .frame.second{position:absolute;width:52%;right:-24px;bottom:-34px;z-index:2;transition-delay:.04s}
+.case-media.has-second{padding-bottom:34px}
+.media-note{margin-top:14px;font-size:13px;color:var(--muted)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:5px 11px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;white-space:nowrap}
+.badge .d{width:7px;height:7px;border-radius:50%}
+.badge.live .d{background:#3E8E0B}
+.badge.dev .d{background:#C77700}
+.badge.idea .d{background:#8A948C}
+.badge.kind{border-color:var(--line-2);font-weight:500;color:var(--ink-2)}
+.case h3{font-size:clamp(28px,3vw,38px);letter-spacing:-.025em;line-height:1.08}
+.case .summary{margin-top:12px;font-size:18px;line-height:1.55;color:var(--muted)}
+.pbh{margin-top:22px;display:grid;gap:14px}
+.pbh div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;font-size:15.5px;line-height:1.55;color:var(--ink-2)}
+.pbh b{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink);padding-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{font-size:13.5px;font-weight:500;background:var(--lime-soft);border:1px solid #D9EE97;border-radius:8px;padding:5px 10px}
+.case .more{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;font-size:15px}
+@media (max-width:900px){
+  .case{grid-template-columns:minmax(0,1fr);gap:34px}
+  .case.flip .case-media{order:0}
+  .case-media .frame.second{right:-8px;width:56%}
+  .pbh div{grid-template-columns:minmax(0,1fr);gap:2px}
+}
+
+/* Granja booking-flow illustration (no screenshot yet) */
+.flow{background:#FBF7EE;padding:26px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;aspect-ratio:16/10}
+.flow-card{background:#fff;border:1px solid #E7DFCF;border-radius:14px;padding:16px;box-shadow:var(--shadow-sm);min-width:0}
+.flow-card h4{font-size:15px;margin-bottom:10px}
+.flow-card small{display:block;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:#7A6E58;margin-bottom:8px;font-weight:600}
+.slot{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;border:1px solid #E7DFCF;border-radius:9px;padding:8px 10px;margin-top:6px}
+.slot.on{border-color:#2F5D2A;background:#EFF6E8;font-weight:600}
+.slot em{font-style:normal;color:#6B6150;white-space:nowrap}
+.steps{display:flex;flex-direction:column;gap:9px}
+.step{display:flex;gap:10px;align-items:center;font-size:12.5px}
+.step i{flex:none;width:22px;height:22px;border-radius:50%;border:1.5px solid #2F5D2A;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;font-weight:700;color:#2F5D2A}
+.step.done i{background:#2F5D2A;color:#fff}
+.flow-cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:4px}
+.flow-cal span{aspect-ratio:1;border-radius:6px;background:#F1EBDF;font-size:10px;display:flex;align-items:center;justify-content:center;color:#6B6150}
+.flow-cal span.a{background:#E3F0D8;color:#2F5D2A}
+.flow-cal span.x{background:#F0DCD6;color:#9A4A3A;text-decoration:line-through}
+.flow-cal span.s{background:#2F5D2A;color:#fff;font-weight:700}
+@media (max-width:600px){.flow{grid-template-columns:minmax(0,1fr);aspect-ratio:auto}.flow .hide-sm{display:none}}
+
+/* Concepts */
+.concepts-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin:72px 0 28px;padding-top:56px;border-top:1px solid var(--line)}
+.concepts-head h3{font-size:clamp(26px,2.6vw,32px);letter-spacing:-.02em}
+.concepts-head p{max-width:520px;color:var(--muted);font-size:15.5px;line-height:1.55}
+.concept{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.concept .frame{border:0;border-bottom:1.5px solid var(--line);border-radius:0;box-shadow:none}
+.concept .frame .bar{border-bottom-color:var(--line-2)}
+.concept .body{padding:24px 26px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
+.concept h4{font-size:22px;letter-spacing:-.015em}
+.concept p{font-size:15px}
+.concept .badges{margin-bottom:2px}
+
+/* Redesign */
+.redesign{background:#fff;border-top:1px solid #E3E7DC;border-bottom:1px solid #E3E7DC;overflow:hidden}
+#work{overflow:hidden}
+.rd-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
+@media (max-width:1000px){.rd-grid{grid-template-columns:minmax(0,1fr)}}
+.compare{position:relative;max-width:620px;width:100%;justify-self:center}
+.compare .blob{width:380px;height:380px;right:-50px;top:40px}
+.compare-inner{position:relative;z-index:1}
 .toggle{display:flex;gap:4px;background:#fff;border:1.5px solid var(--ink);padding:4px;border-radius:999px;width:fit-content;margin:0 auto 20px;box-shadow:var(--shadow-sm)}
-.toggle button{font:inherit;font-size:15px;font-weight:600;padding:11px 22px;border-radius:999px;border:0;cursor:pointer;background:transparent;color:var(--ink);transition:background-color .25s,color .25s}
+.toggle button{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:10px 22px;border-radius:999px;border:0;cursor:pointer;background:transparent;color:var(--ink);transition:background-color .25s,color .25s}
 .toggle button[aria-pressed="true"]{background:var(--ink);color:#fff}
 .toggle button[aria-pressed="false"]:hover{background:#EEF1E8}
 .browser{background:#fff;border:1.5px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:10px 12px 0 var(--ink);transform:rotate(-1.2deg);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
 .compare:hover .browser{transform:rotate(0deg) translateY(-4px);box-shadow:14px 16px 0 var(--ink)}
-.bar{display:flex;align-items:center;gap:7px;padding:11px 16px;background:#F0F2EC;border-bottom:1.5px solid var(--ink)}
-.bar i{width:11px;height:11px;border-radius:50%;background:var(--ink)}
-.bar span{margin-left:12px;flex:1;background:#fff;border:1px solid var(--line-2);border-radius:6px;padding:5px 12px;font-size:12px;color:var(--ink-2)}
-.screen{height:360px}
+.browser .bar{display:flex;align-items:center;gap:7px;padding:11px 16px;background:#F0F2EC;border-bottom:1.5px solid var(--ink)}
+.browser .bar i{width:11px;height:11px;border-radius:50%;background:var(--ink)}
+.browser .bar span{margin-left:12px;flex:1;background:#fff;border:1px solid var(--line-2);border-radius:6px;padding:5px 12px;font-size:12px;color:var(--ink-2)}
+.screen{height:340px}
 .screen[hidden]{display:none}
 .old{background:#DADADA;font-family:'Times New Roman',serif;color:#222;padding:14px}
-.old-head{background:#1B3F8B;color:#FFE94D;padding:10px;font-size:24px;text-align:center;font-weight:bold}
+.old-head{background:#1B3F8B;color:#FFE94D;padding:10px;font-size:22px;text-align:center;font-weight:bold}
 .old-body{display:flex;gap:10px;margin-top:10px}
 .old-nav{width:110px;background:#EFEFEF;padding:8px;font-size:12px;line-height:1.9;color:#00E;text-decoration:underline}
 .old-main{flex:1;font-size:12px;line-height:1.35}
-.old-photo{height:84px;background:#B8B8B8;display:flex;align-items:center;justify-content:center;font-size:11px;color:#444;margin-top:8px}
+.old-photo{height:80px;background:#B8B8B8;display:flex;align-items:center;justify-content:center;font-size:11px;color:#444;margin-top:8px}
 .new{background:#fff;padding:20px 24px;display:flex;flex-direction:column;gap:14px}
 .new-top{display:flex;justify-content:space-between;align-items:center}
 .new-top b{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:18px}
 .new-top span{background:var(--ink);color:#fff;font-size:13px;font-weight:600;padding:9px 16px;border-radius:999px}
 .new-hero{flex:1;border-radius:14px;background:var(--lime);padding:22px;display:flex;flex-direction:column;justify-content:flex-end}
 .new-hero small{font-size:13px;font-weight:600}
-.new-hero strong{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:32px;line-height:1.02;letter-spacing:-.02em;margin-top:6px}
+.new-hero strong{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:30px;line-height:1.02;letter-spacing:-.02em;margin-top:6px}
 .new-tags{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;font-size:13px;font-weight:600}
 .new-tags span{border:1.5px solid var(--ink);border-radius:10px;padding:11px 12px}
-.caption{margin-top:26px;text-align:center;font-size:13px;color:var(--ink-2)}
-
-/* Strip */
-.strip{background:var(--lime);border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);padding:22px 0}
-.strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 32px;font-weight:600;font-size:17px}
-
-/* Sections */
-section.block{padding:112px 0}
-.eyebrow{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
-h2{margin:12px 0 56px;font-size:clamp(34px,4.2vw,56px);line-height:1.04;letter-spacing:-.03em;max-width:760px}
-.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
-
-/* Cards */
-.card{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:36px;box-shadow:var(--shadow-sm);transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s}
-.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:var(--line-2)}
-.card.feature{background:var(--lime);border-color:var(--ink)}
-.num{display:inline-flex;width:52px;height:52px;border-radius:16px;background:var(--ink);color:#fff;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:24px;transition:transform .35s var(--ease)}
-.card:hover .num{transform:rotate(-6deg) scale(1.06)}
-.card.feature .num{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
-.card h3{margin:26px 0 10px;font-size:26px;letter-spacing:-.02em}
-.card p{font-size:16px;line-height:1.6;color:var(--muted)}
-.card.feature p{color:var(--ink)}
-
-/* Included */
-.split{display:flex;flex-wrap:wrap;gap:56px}
-.split-intro{flex:1 1 360px;min-width:0}
-.split-intro h2{margin-bottom:20px}
-.split-intro p{font-size:18px;line-height:1.6;color:var(--muted);max-width:440px}
-.features{flex:1 1 560px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.feat{background:#fff;border-radius:18px;padding:24px;box-shadow:var(--shadow-sm);border:1.5px solid var(--line);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
-.feat:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
-.feat .ico{width:44px;height:44px;border-radius:12px;background:var(--lime);display:flex;align-items:center;justify-content:center;margin-bottom:16px;transition:transform .35s var(--ease)}
-.feat:hover .ico{transform:rotate(-8deg)}
-.feat h3{font-size:20px;margin-bottom:6px}
-.feat p{font-size:15px;line-height:1.55;color:var(--muted)}
+.caption{margin-top:24px;text-align:center;font-size:13px;color:var(--ink-2)}
+.steps-3{display:grid;gap:14px;margin-top:30px}
+.steps-3>div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:start}
+.steps-3 .n{width:44px;height:44px;border-radius:14px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:20px}
+.steps-3>div:last-child .n{background:var(--lime);color:var(--ink);border:1.5px solid var(--ink)}
+.steps-3 h3{font-size:20px;margin-bottom:2px}
+.steps-3 p{color:var(--muted);font-size:15.5px;line-height:1.55}
 
 /* Pricing */
-.pricing{background:#fff;border-top:1px solid #E3E7DC;border-bottom:1px solid #E3E7DC}
+.pricing-head{margin-top:96px}
 .plan{display:flex;flex-direction:column;gap:14px;border-color:var(--line-2)}
 .plan h3{margin:0;font-size:24px}
 .plan-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.badge{background:var(--ink);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;white-space:nowrap}
-.price{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:44px;letter-spacing:-.03em;line-height:1}
-.price small{font-size:17px;font-weight:600;letter-spacing:0}
+.pop{background:var(--ink);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.plan .price{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:44px;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.plan .price small{font-size:17px;font-weight:600;letter-spacing:0}
 .plan .sub{font-size:15px;line-height:1.55}
 .plan ul{list-style:none;margin:8px 0 0;padding:18px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.45}
 .card.feature ul{border-top-color:rgba(20,26,22,.25)}
 .plan li{display:flex;gap:10px;align-items:flex-start}
 .plan li svg{flex:none;margin-top:2px}
-.plan .btn{margin-top:auto;font-size:16px;padding:14px 22px}
+.plan .btn{margin-top:auto;font-size:16px;min-height:46px;padding:12px 22px}
 .plan-gap{flex:1}
-.price-note{margin-top:32px;font-size:15px;color:var(--muted);max-width:760px}
+.price-note{margin-top:28px;font-size:15px;color:var(--muted);max-width:820px}
+
+/* Process */
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px;counter-reset:p}
+.process .card{padding:28px}
+.process h3{font-size:21px;margin:14px 0 6px}
+.process .num{display:inline-flex;width:40px;height:40px;border-radius:12px;background:var(--lime);border:1.5px solid var(--ink);align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:18px}
+.care{margin-top:28px;display:flex;gap:16px;align-items:flex-start;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:22px 26px;box-shadow:var(--shadow-sm)}
+.care p{color:var(--ink-2);font-size:15.5px;line-height:1.6}
 
 /* Why + FAQ */
 .why{text-align:center;max-width:980px;margin:0 auto}
-.why p{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(30px,3.6vw,48px);line-height:1.2;letter-spacing:-.025em}
+.why p{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(28px,3.4vw,44px);line-height:1.2;letter-spacing:-.025em}
 .why .light{font-weight:500;color:var(--muted)}
-.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
 .faq .card{padding:28px}
-.faq h3{margin:0 0 10px;font-size:21px}
+.faq h3{margin:0 0 10px;font-size:20px}
 
-/* CTA */
-.cta{background:var(--lime);border:1.5px solid var(--ink);border-radius:32px;padding:clamp(36px,6vw,80px);display:flex;flex-wrap:wrap;gap:48px;align-items:center}
-.cta-copy{flex:1 1 420px;min-width:0}
-.cta-copy h2{margin:0;font-size:clamp(36px,4.6vw,64px);line-height:1}
+/* Enquiry */
+.cta{background:var(--lime);border:1.5px solid var(--ink);border-radius:32px;padding:clamp(28px,5vw,72px);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px;align-items:start}
+@media (max-width:1000px){.cta{grid-template-columns:minmax(0,1fr)}}
+.cta-copy h2{margin:0;font-size:clamp(36px,4.4vw,60px);line-height:1}
 .cta-copy p{margin-top:20px;font-size:18px;line-height:1.55;max-width:460px}
-form.start{flex:1 1 380px;min-width:0;background:#fff;border:1.5px solid var(--ink);box-shadow:8px 8px 0 var(--ink);border-radius:22px;padding:32px;display:flex;flex-direction:column;gap:8px;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.cta-list{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px;font-size:16px}
+.cta-list li{display:flex;gap:10px;align-items:flex-start}
+.cta-list svg{flex:none;margin-top:3px}
+form.start{background:#fff;border:1.5px solid var(--ink);box-shadow:8px 8px 0 var(--ink);border-radius:22px;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:6px;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
 form.start:hover{transform:translate(-2px,-2px);box-shadow:10px 10px 0 var(--ink)}
-form.start label{font-size:14px;font-weight:600;margin-top:10px}
-form.start input{font:inherit;font-size:16px;padding:15px 16px;border-radius:12px;border:1.5px solid #B9C0B2;background:var(--paper);color:var(--ink);transition:border-color .2s,box-shadow .2s}
-form.start input:hover{border-color:var(--ink-2)}
-form.start input:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 4px rgba(200,240,60,.7)}
-form.start .btn{margin-top:18px;width:100%}
-.fine{margin-top:10px;font-size:13px;color:var(--muted);text-align:center}
-.fine a{color:var(--muted)}
-.hp{position:absolute;left:-5000px}
+.types{border:0;margin:0 0 8px;padding:0;min-width:0}
+.types legend{font-size:14px;font-weight:600;margin-bottom:10px;padding:0}
+.type-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media (max-width:560px){.type-grid{grid-template-columns:minmax(0,1fr)}}
+.type{position:relative}
+.type input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.type label{display:flex;flex-direction:column;gap:4px;height:100%;min-height:44px;border:1.5px solid #B9C0B2;border-radius:14px;padding:12px 14px;cursor:pointer;background:var(--paper);transition:border-color .2s,background-color .2s,box-shadow .2s,transform .2s var(--ease)}
+.type label b{font-size:15px}
+.type label span{font-size:13px;color:var(--muted);line-height:1.35}
+.type label:hover{border-color:var(--ink-2);transform:translateY(-1px)}
+.type input:checked+label{border-color:var(--ink);background:var(--lime-soft);box-shadow:inset 0 0 0 1px var(--ink)}
+.type input:focus-visible+label{outline:3px solid var(--ink);outline-offset:3px}
+.field{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.field label{font-size:14px;font-weight:600}
+.field label .opt{font-weight:400;color:var(--muted)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}
+@media (max-width:560px){.two{grid-template-columns:minmax(0,1fr)}}
+form.start input[type=text],form.start input[type=email],form.start textarea{font:inherit;font-size:16px;padding:13px 15px;border-radius:12px;border:1.5px solid #B9C0B2;background:var(--paper);color:var(--ink);transition:border-color .2s,box-shadow .2s;width:100%}
+form.start textarea{min-height:120px;resize:vertical;line-height:1.5}
+form.start input:hover,form.start textarea:hover{border-color:var(--ink-2)}
+form.start input:focus,form.start textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 4px rgba(200,240,60,.75)}
+form.start [aria-invalid=true]{border-color:#B42318 !important}
+.hint{font-size:13px;color:var(--muted)}
+.err{font-size:13.5px;font-weight:500;color:#B42318;min-height:0}
+.err:empty{display:none}
+form.start .btn{margin-top:16px;width:100%}
 .form-status{margin:6px 0 0;font-size:15px;font-weight:500;text-align:center}
 .form-status:empty{display:none}
 .form-status.error{color:#B42318}
-.form-done{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:24px 8px}
+.fine{margin-top:10px;font-size:13px;color:var(--muted);text-align:center}
+.fine a{color:var(--muted)}
+.hp{position:absolute;left:-5000px}
+.form-done{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:28px 8px}
 .form-done .tick{width:56px;height:56px;border-radius:50%;background:var(--lime);border:1.5px solid var(--ink);display:flex;align-items:center;justify-content:center}
 .form-done h3{font-size:26px;letter-spacing:-.02em}
-.form-done p{color:var(--muted);font-size:16px;line-height:1.55;max-width:320px}
+.form-done p{color:var(--muted);font-size:16px;line-height:1.55;max-width:360px}
 form.start button[disabled]{opacity:.6;cursor:wait;transform:none;box-shadow:none}
 
 /* Footer */
@@ -200,12 +334,20 @@ footer .brand{font-size:20px;color:var(--ink)}
 
 @media (max-width:600px){
   .wrap{padding:0 20px}
-  .hero{padding:40px 0 72px}
+  .hero{padding:44px 0 64px}
   section.block{padding:80px 0}
-  .blob{width:300px;height:300px;right:-80px}
-  .screen{height:330px}
-  .new-hero strong{font-size:26px}
-  .card{padding:28px}
+  .blob{width:300px;height:300px;right:-90px}
+  .hero-visual .float{left:-8px;width:64%}
+  .screen{height:320px}
+  .new-hero strong{font-size:25px}
+  .card{padding:26px}
+  .case{padding:40px 0}
+  .case-media.has-second{padding-bottom:0}
+  .case-media .frame.second{display:none}
+  .case-media .media-note{margin-top:14px !important}
+  .strip span[aria-hidden]{display:none}
+  .strip .wrap{justify-content:flex-start;gap:8px 20px;font-size:15px}
+  .section-lead{margin-bottom:40px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none !important;animation:none !important;scroll-behavior:auto !important}
@@ -215,7 +357,7 @@ footer .brand{font-size:20px;color:var(--ink)}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header>
+<header class="site">
   <nav class="wrap nav" aria-label="Main">
     <a href="#top" class="brand" aria-label="Spruce Studio home">
       <svg width="36" height="36" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#C8F03C"/><path d="M17 6 L24 15 H20.5 L26 23 H8 L13.5 15 H10 Z" fill="#141A16"/><rect x="15.5" y="23" width="3" height="5" fill="#141A16"/></svg>
@@ -223,97 +365,305 @@ footer .brand{font-size:20px;color:var(--ink)}
     </a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
     <div class="nav-links" id="nav-links">
-      <a href="#how">How it works</a>
-      <a href="#included">What you get</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#redesign">Free redesign</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
-      <a href="#start" class="btn btn-dark">Get a free redesign</a>
+      <a href="#start" class="btn btn-dark">Start a project</a>
     </div>
   </nav>
 </header>
 
 <main id="main">
 
+<!-- HERO -->
 <section class="hero" id="top">
   <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="pill"><span class="dot" aria-hidden="true"></span>Web design for Melbourne, Geelong &amp; regional Victoria</p>
-      <h1>We redesign your website first. <span class="mark">You decide after.</span></h1>
-      <p class="lead">We build a modern version of your business website and show it to you before you pay anything. If you like it, it's yours. If you don't, you owe nothing.</p>
+    <div>
+      <p class="pill"><span class="dot" aria-hidden="true"></span>Web design and custom web apps · Melbourne, Geelong &amp; Victoria</p>
+      <h1>Beautiful websites. <span class="mark">Smarter business systems.</span></h1>
+      <p class="lead">From your first website to a complete custom booking or business management system, Spruce Studio builds digital experiences around the way your business works.</p>
       <div class="cta-row">
-        <a href="#start" class="btn btn-dark">Show me my new website <span class="arrow" aria-hidden="true">→</span></a>
-        <a href="#how" class="btn btn-light">How it works</a>
+        <a href="#start" class="btn btn-dark">Start a project <span class="arrow" aria-hidden="true">→</span></a>
+        <a href="#work" class="btn btn-light">View my work</a>
       </div>
+      <p class="hero-note">Already have a website? <a href="#redesign">See it redesigned for free</a>, before you pay anything.</p>
     </div>
-
-    <div class="compare">
+    <div class="hero-visual">
       <div class="blob" aria-hidden="true"></div>
-      <div class="compare-inner">
-        <div class="toggle" role="group" aria-label="Compare the old and new website">
-          <button type="button" data-view="before" aria-pressed="false">Before</button>
-          <button type="button" data-view="after" aria-pressed="true">After Spruce</button>
-        </div>
-        <div class="browser">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>yourbusiness.com.au</span></div>
-          <div class="screen old" id="screen-before" hidden aria-label="Example of an outdated website">
-            <div class="old-head">Welcome to Smith Plumbing!!!</div>
-            <div class="old-body">
-              <div class="old-nav">Home<br>About Us<br>Services<br>Gallery<br>Links<br>Contact</div>
-              <div class="old-main">
-                <p>We have been servicing the area for many years. Please call us for all your plumbing needs. We do hot water, blocked drains, gas fitting and much more. Click on the links on the left to find out more information about our company and services.</p>
-                <div class="old-photo">[ photo not loading ]</div>
-                <p style="margin-top:8px;font-size:10px;color:#555">Site last updated 2014 · Best viewed at 1024×768</p>
-              </div>
-            </div>
-          </div>
-          <div class="screen new" id="screen-after" aria-label="Example of the same website after a Spruce Studio redesign">
-            <div class="new-top"><b>Smith Plumbing</b><span>Call now</span></div>
-            <div class="new-hero"><small>Available 7 days</small><strong>Blocked drain?<br>We're there today.</strong></div>
-            <div class="new-tags"><span>Hot water</span><span>Drains</span><span>Gas fitting</span></div>
-          </div>
-        </div>
-        <p class="caption">Example business. Tap Before / After to compare.</p>
-      </div>
+      <figure class="frame main" style="margin:0">
+        <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>LabSight QC · Dashboard</span></div>
+        <img src="assets/work/labsight-dashboard.webp" width="1600" height="1000" alt="LabSight QC dashboard showing today's QC runs, a status board for each assay and a list of runs that need attention" fetchpriority="high">
+      </figure>
+      <figure class="frame float" style="margin:0">
+        <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Booking calendar</span></div>
+        <img src="assets/work/solara-booking.webp" width="1600" height="1000" alt="A booking calendar with available dates and a booking request form">
+      </figure>
+      <p class="shot-caption">Real screenshots · demo data</p>
     </div>
   </div>
 </section>
 
 <div class="strip" role="note">
-  <div class="wrap"><span>No upfront cost</span><span aria-hidden="true">✦</span><span>See it before you pay</span><span aria-hidden="true">✦</span><span>Works on every phone</span><span aria-hidden="true">✦</span><span>Built in Victoria</span></div>
+  <div class="wrap"><span>New websites</span><span aria-hidden="true">✦</span><span>Redesigns</span><span aria-hidden="true">✦</span><span>Booking systems</span><span aria-hidden="true">✦</span><span>Dashboards</span><span aria-hidden="true">✦</span><span>Built in Victoria</span></div>
 </div>
 
-<section class="block" id="how">
+<!-- SERVICES -->
+<section class="block" id="services">
   <div class="wrap">
-    <p class="eyebrow">How it works</p>
-    <h2>Three steps. Only the last one involves money.</h2>
+    <p class="eyebrow">Services</p>
+    <h2>Three ways I can help.</h2>
+    <p class="section-lead">Start with a fresh website, upgrade the one you have, or build the system behind it: bookings, queues, dashboards and the everyday workflows that run your business.</p>
     <div class="grid-3">
-      <article class="card"><span class="num">1</span><h3>Send us your web address</h3><p>Or we find you first. Either way, we start from the site you already have and what your customers need from it.</p></article>
-      <article class="card"><span class="num">2</span><h3>We rebuild it, for free</h3><p>A fresh, fast, mobile-friendly version with your services, contact details and branding front and centre.</p></article>
-      <article class="card feature"><span class="num">3</span><h3>You decide</h3><p>Love it? We put it live on your domain. Not for you? Walk away. No invoice, no hard sell.</p></article>
+      <article class="card service">
+        <div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M8 14h4"/></svg></div>
+        <h3>Website design and development</h3>
+        <p>A brand-new, responsive website built from scratch around your business, your customers and how they get in touch.</p>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Designed for phones first</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Fast, accessible and easy to find on Google</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Enquiry forms, booking requests, galleries</li>
+        </ul>
+        <p class="price-tag">Custom quote</p>
+        <div class="actions"><a href="#start" class="btn btn-light" data-project="new">Discuss your project <span class="arrow" aria-hidden="true">→</span></a></div>
+      </article>
+      <article class="card service feature">
+        <div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg></div>
+        <h3>Website redesign</h3>
+        <p>I redesign your existing website first and show it to you. If you like it, it's yours. If you don't, you owe nothing.</p>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Free redesign, usually within 3 business days</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Up to 5 pages, live on your domain</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Optional upkeep for $59/month</li>
+        </ul>
+        <p class="price-tag">From $999</p>
+        <div class="actions"><a href="#start" class="btn btn-dark" data-project="redesign">Get a free redesign <span class="arrow" aria-hidden="true">→</span></a><a href="#redesign" class="link">How it works</a></div>
+      </article>
+      <article class="card service">
+        <div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></div>
+        <h3>Custom web applications</h3>
+        <p>Software shaped around your workflow, so your team stops juggling spreadsheets, phone calls and paper forms.</p>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Booking and reservation systems</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Appointment and queue management</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Admin dashboards and reporting</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Inventory and operational workflows</li>
+        </ul>
+        <p class="price-tag">Custom quote</p>
+        <div class="actions"><a href="#start" class="btn btn-light" data-project="app">Discuss your project <span class="arrow" aria-hidden="true">→</span></a></div>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="block" id="included" style="padding-top:0">
-  <div class="wrap split">
-    <div class="split-intro">
-      <p class="eyebrow">What you get</p>
-      <h2>A website that does its job.</h2>
-      <p>Most customers check your website before they call. An old one quietly sends them to someone else. A spruced-up one gets the phone ringing.</p>
-    </div>
-    <div class="features">
-      <div class="feat"><div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div><h3>Looks right on phones</h3><p>Most visitors are on a phone. Your site will be built for that first.</p></div>
-      <div class="feat"><div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Loads fast</h3><p>Lean, modern code. No waiting, no spinning wheels.</p></div>
-      <div class="feat"><div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div><h3>Easy to find on Google</h3><p>Clear page titles, local search basics and a Google Maps listing link.</p></div>
-      <div class="feat"><div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div><h3>One tap to contact you</h3><p>Call, email and enquiry buttons where customers expect them.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="block pricing" id="pricing">
+<!-- WORK -->
+<section class="block" id="work" style="padding-top:24px">
   <div class="wrap">
-    <p class="eyebrow">Pricing</p>
-    <h2>Simple prices. You only pay once you've seen it.</h2>
+    <p class="eyebrow">Selected work</p>
+    <h2>Practical systems, not just pretty pages.</h2>
+    <p class="section-lead">A mix of live websites, software in development and redesign concepts. Each one is labelled for what it is.</p>
+
+    <!-- Granja de Luis -->
+    <article class="case" id="work-granja">
+      <div class="case-media">
+        <figure class="frame" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>granjadeluis.com · Booking calendar</span></div>
+          <!-- TODO: replace this illustration with a real screenshot of granjadeluis.com (and, if possible, the admin dashboard with demo data) -->
+          <div class="flow" role="img" aria-label="Illustration of the Granja de Luis booking flow: pick a date and time slot, send a reservation request, then the booking is confirmed once the deposit is received">
+            <div class="flow-card">
+              <small>Pick a date</small>
+              <div class="flow-cal" aria-hidden="true">
+                <span>8</span><span class="a">9</span><span class="a">10</span><span class="x">11</span><span class="a">12</span><span class="x">13</span><span class="x">14</span>
+                <span class="a">15</span><span class="a">16</span><span class="s">17</span><span class="a">18</span><span class="a">19</span><span class="a">20</span><span class="x">21</span>
+              </div>
+              <h4 style="margin-top:14px">Booking time slot</h4>
+              <div class="slot"><span>Day tour</span><em>10am–6pm</em></div>
+              <div class="slot on"><span>Overnight</span><em>8pm–8am</em></div>
+              <div class="slot hide-sm"><span>22 hours</span><em>10am–8am</em></div>
+            </div>
+            <div class="flow-card hide-sm">
+              <small>Reservation status</small>
+              <div class="steps">
+                <div class="step done"><i>✓</i>Request sent</div>
+                <div class="step done"><i>✓</i>Details emailed to guest</div>
+                <div class="step"><i>3</i>Deposit received</div>
+                <div class="step"><i>4</i>Booking confirmed</div>
+              </div>
+            </div>
+          </div>
+        </figure>
+        <p class="media-note">Illustration of the booking flow. Screenshot to follow.</p>
+      </div>
+      <div>
+        <div class="badges"><span class="badge live"><span class="d" aria-hidden="true"></span>Live</span><span class="badge kind">Resort website + booking system</span></div>
+        <h3>Granja de Luis Cabins and Farm Stay</h3>
+        <p class="summary">A cabin and farm stay in Sto. Tomas, Batangas, now taking reservation requests online.</p>
+        <div class="pbh">
+          <div><b>The problem</b><p>Guests need to check open dates, pick a time slot and give their group details before a booking can be confirmed, and the owners need to track deposits.</p></div>
+          <div><b>What I built</b><p>A public website with an availability calendar and reservation form, plus a booking administration dashboard to manage requests and confirm deposits.</p></div>
+          <div><b>How it helps</b><p>Guests see open dates and send a complete request in one go. The owners confirm each booking once the deposit arrives, from one place.</p></div>
+        </div>
+        <div class="chips" aria-label="Features"><span>Availability calendar</span><span>Day, overnight and 22-hour slots</span><span>Guest, kids and pet counts</span><span>Discount codes</span><span>Deposit confirmation</span><span>Admin dashboard</span></div>
+        <div class="more"><a class="link" href="https://granjadeluis.com/" target="_blank" rel="noopener">Visit granjadeluis.com <span aria-hidden="true">↗</span><span class="sr" style="position:absolute;left:-9999px"> (opens in a new tab)</span></a></div>
+      </div>
+    </article>
+
+    <!-- LabSight QC -->
+    <article class="case flip" id="work-labsight">
+      <div class="case-media has-second">
+        <figure class="frame" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>LabSight QC · Levey–Jennings chart</span></div>
+          <img src="assets/work/labsight-lj-chart.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="LabSight QC Levey–Jennings chart showing two control levels over 90 days, with calibration and reagent lot markers and flagged results">
+        </figure>
+        <figure class="frame second" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Dashboard</span></div>
+          <img src="assets/work/labsight-dashboard.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="LabSight QC dashboard with a QC status board and runs needing attention">
+        </figure>
+        <p class="media-note" style="margin-top:48px">Screenshots use invented demo data.</p>
+      </div>
+      <div>
+        <div class="badges"><span class="badge dev"><span class="d" aria-hidden="true"></span>In development · demo</span><span class="badge kind">Clinical laboratory web app</span></div>
+        <h3>LabSight QC</h3>
+        <p class="summary">Quality-control software for clinical laboratories, built by a medical laboratory scientist who works with QC every day.</p>
+        <div class="pbh">
+          <div><b>The problem</b><p>Daily QC review, rule failures, corrective actions and monthly reports are often spread across instruments, spreadsheets and paper.</p></div>
+          <div><b>What I built</b><p>A multi-site web app covering the daily QC loop: result entry with live Westgard rule checks, Levey–Jennings charts, a review queue, investigations with second-person sign-off, and monthly reports.</p></div>
+          <div><b>How it helps</b><p>Scientists see whether a run passes before they save it. Supervisors review in one queue, and every correction keeps a full audit trail.</p></div>
+        </div>
+        <div class="chips" aria-label="Features"><span>Levey–Jennings charts</span><span>Westgard rules</span><span>QC review queue</span><span>Investigations</span><span>Corrective actions</span><span>Audit trail</span><span>Monthly reports</span></div>
+        <div class="more"><span class="hint">Not yet in use by any laboratory. Demo available on request.</span></div>
+      </div>
+    </article>
+
+    <!-- LSU -->
+    <article class="case" id="work-lsu">
+      <div class="case-media">
+        <figure class="frame" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>labscienceunfiltered.com</span></div>
+          <img src="assets/work/lsu-home.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Lab Science Unfiltered homepage: Clinical laboratory science, explained, with a diagram of the sodium-potassium pump">
+        </figure>
+      </div>
+      <div>
+        <div class="badges"><span class="badge live"><span class="d" aria-hidden="true"></span>Live</span><span class="badge kind">Education platform · own project</span></div>
+        <h3>Lab Science Unfiltered</h3>
+        <p class="summary">A learning platform that explains clinical laboratory science through lessons, practice quizzes and cases.</p>
+        <div class="pbh">
+          <div><b>The problem</b><p>Students and new scientists memorise results without understanding the science behind them, and good practice questions are hard to find.</p></div>
+          <div><b>What I built</b><p>A database-backed site with structured lessons, practice quizzes scored on the server with full explanations, and an admin area to write, review, import and publish content.</p></div>
+          <div><b>How it helps</b><p>Learners practise by topic and see where they're weak. Content moves through draft, review and published stages before anyone sees it.</p></div>
+        </div>
+        <div class="chips" aria-label="Features"><span>Lessons with equations and tables</span><span>Practice quizzes</span><span>Per-topic results</span><span>Content admin</span><span>Review workflow</span><span>CSV/JSON import</span><span>Light and dark themes</span></div>
+        <div class="more"><a class="link" href="https://www.labscienceunfiltered.com" target="_blank" rel="noopener">Visit labscienceunfiltered.com <span aria-hidden="true">↗</span><span style="position:absolute;left:-9999px"> (opens in a new tab)</span></a></div>
+      </div>
+    </article>
+
+    <!-- Concepts -->
+    <div class="concepts-head">
+      <h3>Redesign previews and concepts</h3>
+      <p>Previews made to show business owners what their site could become. They are design previews, not finished client projects.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card concept">
+        <figure class="frame" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Ambucore Ambulance Services</span></div><img src="assets/work/ambucore.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Ambucore redesign preview: Professional ambulance care, right when it matters, with tap-to-call numbers"></figure>
+        <div class="body">
+          <div class="badges"><span class="badge idea"><span class="d" aria-hidden="true"></span>Redesign preview</span></div>
+          <h4>Ambucore Ambulance Services</h4>
+          <p>A clearer site for an ambulance and medical standby provider in Metro Manila: tap-to-call numbers for every network, event standby and quote requests up front.</p>
+        </div>
+      </article>
+      <article class="card concept">
+        <figure class="frame" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Mel Auto Care</span></div><img src="assets/work/mel-auto-care.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Mel Auto Care redesign preview with a workshop picker showing address, phone number and opening hours"></figure>
+        <div class="body">
+          <div class="badges"><span class="badge idea"><span class="d" aria-hidden="true"></span>Redesign concept</span></div>
+          <h4>Mel Auto Care</h4>
+          <p>Four workshops, one site: a single booking form that routes each request to the right workshop, with tap-to-call numbers, hours and directions for every location.</p>
+        </div>
+      </article>
+      <article class="card concept">
+        <figure class="frame" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Solara Sunset Villas</span></div><img src="assets/work/solara-hero.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Solara Sunset Villas concept: Your own private villa, your own pool"></figure>
+        <div class="body">
+          <div class="badges"><span class="badge idea"><span class="d" aria-hidden="true"></span>Booking concept</span></div>
+          <h4>Solara Sunset Villas</h4>
+          <p>A pool-villa site with an availability calendar, live price estimate and down-payment choice. A front-end demo: nothing is sent or charged.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HOW I WORK -->
+<section class="block" style="padding-top:0" aria-labelledby="process-title">
+  <div class="wrap">
+    <p class="eyebrow">How custom projects work</p>
+    <h2 id="process-title">Built around how your business actually runs.</h2>
+    <p class="section-lead">New websites and web applications start with a conversation, not a template.</p>
+    <div class="process">
+      <article class="card"><span class="num">1</span><h3>Understand</h3><p>We talk through your workflow, your users and what's slowing things down today.</p></article>
+      <article class="card"><span class="num">2</span><h3>Prototype</h3><p>You see clickable screens early, so we can fix the flow before it's built.</p></article>
+      <article class="card"><span class="num">3</span><h3>Build</h3><p>The real thing, tested with realistic demo data and shown to you as it grows.</p></article>
+      <article class="card feature"><span class="num" style="background:#fff">4</span><h3>Launch and support</h3><p>We go live together, and I stay on hand for changes and improvements.</p></article>
+    </div>
+    <div class="care">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
+      <p><b style="color:var(--ink)">Privacy is part of the design.</b> Systems that handle personal information are built with role-based access and an audit trail where they need one, and demos and screenshots only ever use invented data.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REDESIGN -->
+<section class="block redesign" id="redesign">
+  <div class="wrap">
+    <div class="rd-grid">
+      <div>
+        <p class="eyebrow">Free website redesign</p>
+        <h2>Already have a website? I'll redesign it first. <span class="mark">You decide after.</span></h2>
+        <p class="section-lead" style="margin-bottom:0">I build a modern version of your current site and show it to you before you pay anything. If you like it, it's yours. If you don't, you owe nothing.</p>
+        <div class="steps-3">
+          <div><span class="n">1</span><div><h3>Send me your web address</h3><p>Or I find you first. Either way, I start from the site you already have.</p></div></div>
+          <div><span class="n">2</span><div><h3>I rebuild it, for free</h3><p>Fast, mobile-friendly and clear, usually within 3 business days.</p></div></div>
+          <div><span class="n">3</span><div><h3>You decide</h3><p>Love it? It goes live on your domain. Not for you? Walk away. No invoice, no hard sell.</p></div></div>
+        </div>
+        <div class="cta-row"><a href="#start" class="btn btn-dark" data-project="redesign">Get my free redesign <span class="arrow" aria-hidden="true">→</span></a></div>
+      </div>
+
+      <div class="compare">
+        <div class="blob" aria-hidden="true"></div>
+        <div class="compare-inner">
+          <div class="toggle" role="group" aria-label="Compare the old and new website">
+            <button type="button" data-view="before" aria-pressed="false">Before</button>
+            <button type="button" data-view="after" aria-pressed="true">After Spruce</button>
+          </div>
+          <div class="browser">
+            <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>yourbusiness.com.au</span></div>
+            <div class="screen old" id="screen-before" hidden aria-label="Example of an outdated website">
+              <div class="old-head">Welcome to Smith Plumbing!!!</div>
+              <div class="old-body">
+                <div class="old-nav">Home<br>About Us<br>Services<br>Gallery<br>Links<br>Contact</div>
+                <div class="old-main">
+                  <p>We have been servicing the area for many years. Please call us for all your plumbing needs. We do hot water, blocked drains, gas fitting and much more. Click on the links on the left to find out more information about our company and services.</p>
+                  <div class="old-photo">[ photo not loading ]</div>
+                  <p style="margin-top:8px;font-size:10px;color:#555">Site last updated 2014 · Best viewed at 1024×768</p>
+                </div>
+              </div>
+            </div>
+            <div class="screen new" id="screen-after" aria-label="Example of the same website after a Spruce Studio redesign">
+              <div class="new-top"><b>Smith Plumbing</b><span>Call now</span></div>
+              <div class="new-hero"><small>Available 7 days</small><strong>Blocked drain?<br>We're there today.</strong></div>
+              <div class="new-tags"><span>Hot water</span><span>Drains</span><span>Gas fitting</span></div>
+            </div>
+          </div>
+          <p class="caption">Example business. Tap Before / After to compare.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pricing -->
+    <div class="pricing-head" id="pricing">
+      <p class="eyebrow">Redesign pricing</p>
+      <h2>Simple prices. You only pay once you've seen it.</h2>
+      <p class="section-lead">These prices are for redesigns of existing websites. New websites and custom applications are quoted to suit the project.</p>
+    </div>
     <div class="grid-3">
       <article class="card plan">
         <h3>The Refresh</h3>
@@ -328,10 +678,10 @@ footer .brand{font-size:20px;color:var(--ink)}
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>2 rounds of changes</li>
         </ul>
         <div class="plan-gap"></div>
-        <a href="#start" class="btn btn-light">Start with a free redesign</a>
+        <a href="#start" class="btn btn-light" data-project="redesign">Start with a free redesign</a>
       </article>
       <article class="card plan feature">
-        <div class="plan-head"><h3>Refresh + Upkeep</h3><span class="badge">Most popular</span></div>
+        <div class="plan-head"><h3>Refresh + Upkeep</h3><span class="pop">Most popular</span></div>
         <p class="price">$999 <small>+ $59/month</small></p>
         <p class="sub">We look after it, so you never have to think about it.</p>
         <ul>
@@ -342,7 +692,7 @@ footer .brand{font-size:20px;color:var(--ink)}
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>No lock-in contract</li>
         </ul>
         <div class="plan-gap"></div>
-        <a href="#start" class="btn btn-dark">Start with a free redesign</a>
+        <a href="#start" class="btn btn-dark" data-project="redesign">Start with a free redesign</a>
       </article>
       <article class="card plan">
         <h3>Edit It Yourself</h3>
@@ -355,46 +705,89 @@ footer .brand{font-size:20px;color:var(--ink)}
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Add Upkeep for $59/month for hosting and support</li>
         </ul>
         <div class="plan-gap"></div>
-        <a href="#start" class="btn btn-light">Start with a free redesign</a>
+        <a href="#start" class="btn btn-light" data-project="redesign">Start with a free redesign</a>
       </article>
     </div>
-    <p class="price-note">All prices in Australian dollars. Need more than 5 pages, online bookings or a shop? Tell us what you need and we'll quote it.</p>
+    <p class="price-note">All prices in Australian dollars. Need more than 5 pages, online bookings or a shop? Tell me what you need and I'll quote it.</p>
   </div>
 </section>
 
 <section class="block">
   <div class="wrap why">
-    <p>spruce up <span class="light">(verb)</span>: to make something neat, fresh and smart. <span class="mark" style="padding:0 10px;border-radius:10px">That's the whole job.</span></p>
+    <p>spruce up <span class="light">(verb)</span>: to make something neat, fresh and smart. <span class="mark" style="padding:0 10px;border-radius:10px">Websites and the systems behind them.</span></p>
   </div>
 </section>
 
+<!-- FAQ -->
 <section class="block" id="faq" style="padding-top:0">
   <div class="wrap">
     <p class="eyebrow">Questions</p>
     <h2>Fair questions, straight answers.</h2>
-    <div class="faq">
-      <article class="card"><h3>Why do the work before you're paid?</h3><p>Because it's hard to judge a website from a quote. Seeing your own business on a better site makes the decision easy, either way.</p></article>
-      <article class="card"><h3>What if I don't like it?</h3><p>Tell us what to change, or tell us no. There's nothing to pay and nothing to cancel.</p></article>
-      <article class="card"><h3>Do I keep my domain and email?</h3><p>Yes. Your web address and email stay as they are. We just replace what people see.</p></article>
+    <div class="faq" style="margin-top:40px">
+      <article class="card"><h3>Do you only redesign websites?</h3><p>No. I also design brand-new websites and build custom web applications, such as booking and reservation systems, queue management and admin dashboards.</p></article>
+      <article class="card"><h3>Is the free redesign available for new builds and apps?</h3><p>The free redesign is for businesses with an existing website. New websites and custom applications start with a conversation about what you need, then a written quote before any work begins.</p></article>
+      <article class="card"><h3>Can you build a booking or queue system?</h3><p>Yes. Tell me how bookings, appointments or queues work today and who needs to see what, and I'll suggest the simplest system that fits.</p></article>
+      <article class="card"><h3>Why redesign before you're paid?</h3><p>Because it's hard to judge a website from a quote. Seeing your own business on a better site makes the decision easy, either way.</p></article>
+      <article class="card"><h3>What if I don't like my redesign?</h3><p>Tell me what to change, or tell me no. There's nothing to pay and nothing to cancel.</p></article>
+      <article class="card"><h3>Do I keep my domain and email?</h3><p>Yes. Your web address and email stay as they are. I just replace what people see.</p></article>
     </div>
   </div>
 </section>
 
+<!-- ENQUIRY -->
 <section class="block" id="start" style="padding-top:0;padding-bottom:96px">
   <div class="wrap">
     <div class="cta">
       <div class="cta-copy">
-        <h2>Curious what your site could look like?</h2>
-        <p>Send us your web address. We'll email you a link to your redesigned site, usually within 3 business days.</p>
+        <h2>Let's build something useful.</h2>
+        <p>Tell me what you need. A new website, a free redesign of the one you have, or a system to run part of your business.</p>
+        <ul class="cta-list">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>No payment details, no obligation</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Free redesigns usually within 3 business days</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Custom projects get a written quote first</li>
+        </ul>
       </div>
-      <form class="start" id="start-form" action="https://formspree.io/f/mwlozkyb" method="POST">
-        <input type="hidden" name="_subject" value="New free redesign request">
+      <form class="start" id="start-form" action="https://formspree.io/f/mwlozkyb" method="POST" novalidate>
+        <input type="hidden" name="_subject" id="f-subject" value="New Spruce Studio enquiry">
         <label class="hp" aria-hidden="true">Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
-        <label for="site">Your current website</label>
-        <input id="site" name="website" type="text" inputmode="url" placeholder="yourbusiness.com.au" required>
-        <label for="email">Your email</label>
-        <input id="email" name="email" type="email" placeholder="you@yourbusiness.com.au" autocomplete="email" required>
-        <button type="submit" class="btn btn-dark" id="start-submit">Get my free redesign <span class="arrow" aria-hidden="true">→</span></button>
+
+        <fieldset class="types" aria-describedby="err-type">
+          <legend>What do you need?</legend>
+          <div class="type-grid">
+            <div class="type"><input type="radio" name="project_type" id="t-new" value="New website" data-key="new" required><label for="t-new"><b>New website</b><span>Built from scratch</span></label></div>
+            <div class="type"><input type="radio" name="project_type" id="t-redesign" value="Website redesign" data-key="redesign"><label for="t-redesign"><b>Website redesign</b><span>Free redesign first</span></label></div>
+            <div class="type"><input type="radio" name="project_type" id="t-app" value="Custom web application" data-key="app"><label for="t-app"><b>Custom web app</b><span>Bookings, queues, dashboards</span></label></div>
+          </div>
+          <p class="err" id="err-type"></p>
+        </fieldset>
+
+        <div class="two">
+          <div class="field">
+            <label for="f-business">Business name</label>
+            <input id="f-business" name="business" type="text" autocomplete="organization" required aria-describedby="err-business">
+            <p class="err" id="err-business"></p>
+          </div>
+          <div class="field">
+            <label for="f-email">Your email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@yourbusiness.com.au" required aria-describedby="err-email">
+            <p class="err" id="err-email"></p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="f-site">Your current website <span class="opt" id="site-opt">(optional for new builds)</span></label>
+          <input id="f-site" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com.au" aria-describedby="err-site">
+          <p class="err" id="err-site"></p>
+        </div>
+
+        <div class="field">
+          <label for="f-message"><span id="msg-label">Tell me what you need</span> <span class="opt" id="msg-opt"></span></label>
+          <textarea id="f-message" name="message" rows="4" placeholder="A few lines is plenty: what the business does, what you need, and any deadline." aria-describedby="msg-hint err-message"></textarea>
+          <p class="hint" id="msg-hint">Please don't include patient, customer or other personal details.</p>
+          <p class="err" id="err-message"></p>
+        </div>
+
+        <button type="submit" class="btn btn-dark" id="start-submit">Send enquiry <span class="arrow" aria-hidden="true">→</span></button>
         <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         <p class="fine">No payment details. No obligation. <a href="privacy.html">Privacy</a></p>
       </form>
@@ -413,61 +806,148 @@ footer .brand{font-size:20px;color:var(--ink)}
 </footer>
 
 <script>
-(function(){
+{
   // Before / after toggle
-  var buttons = document.querySelectorAll('.toggle button');
-  var before = document.getElementById('screen-before');
-  var after = document.getElementById('screen-after');
-  buttons.forEach(function(b){
-    b.addEventListener('click', function(){
-      var showBefore = b.dataset.view === 'before';
-      before.hidden = !showBefore; after.hidden = showBefore;
-      buttons.forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
-    });
-  });
+  const buttons = document.querySelectorAll('.toggle button');
+  const before = document.getElementById('screen-before');
+  const after = document.getElementById('screen-after');
+  buttons.forEach(b => b.addEventListener('click', () => {
+    const showBefore = b.dataset.view === 'before';
+    before.hidden = !showBefore; after.hidden = showBefore;
+    buttons.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  }));
+
   // Mobile menu
-  var menuBtn = document.querySelector('.menu-btn');
-  var links = document.getElementById('nav-links');
-  menuBtn.addEventListener('click', function(){
-    var open = links.classList.toggle('open');
+  const menuBtn = document.querySelector('.menu-btn');
+  const links = document.getElementById('nav-links');
+  const closeMenu = () => { links.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.textContent = 'Menu'; };
+  menuBtn.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
     menuBtn.setAttribute('aria-expanded', String(open));
     menuBtn.textContent = open ? 'Close' : 'Menu';
   });
-  links.querySelectorAll('a').forEach(function(a){
-    a.addEventListener('click', function(){ links.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); menuBtn.textContent = 'Menu'; });
-  });
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && links.classList.contains('open')) { closeMenu(); menuBtn.focus(); } });
+
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  // Free redesign form: submit to Formspree without leaving the page.
-  // Without JavaScript, the form still posts normally via its action attribute.
-  var form = document.getElementById('start-form');
-  var submitBtn = document.getElementById('start-submit');
-  var status = document.getElementById('form-status');
-  var btnLabel = submitBtn.innerHTML;
-  form.addEventListener('submit', function(e){
+  // Enquiry form
+  const TYPES = {
+    new: {
+      subject: 'New website enquiry', button: 'Send my project details',
+      siteOptional: true, siteNote: '(optional for new builds)', msgRequired: true, msgLabel: 'Tell me about your new website',
+      placeholder: 'What does the business do, what should the website help with, and do you have a deadline?',
+      doneTitle: 'Thanks, your brief is in!', doneText: "I'll read it and get back to you to arrange a chat about your new website."
+    },
+    redesign: {
+      subject: 'Free redesign request', button: 'Get my free redesign',
+      siteOptional: false, siteNote: '', msgRequired: false, msgLabel: 'Anything I should know?',
+      placeholder: 'Optional: what you like or dislike about your current site.',
+      doneTitle: 'Got it, thanks!', doneText: "I'll look at your current site and email you a link to your free redesign, usually within 3 business days."
+    },
+    app: {
+      subject: 'Custom web app enquiry', button: 'Discuss my project',
+      siteOptional: true, siteNote: '(optional)', msgRequired: true, msgLabel: 'What should the system do?',
+      placeholder: 'For example: patients book appointments online, staff manage a queue on screen, and managers see daily numbers.',
+      doneTitle: 'Thanks, message received!', doneText: "I'll review what you need and get back to you to set up a short call."
+    }
+  };
+
+  const form = document.getElementById('start-form');
+  const submitBtn = document.getElementById('start-submit');
+  const status = document.getElementById('form-status');
+  const subject = document.getElementById('f-subject');
+  const radios = form.querySelectorAll('input[name=project_type]');
+  const f = { business: document.getElementById('f-business'), email: document.getElementById('f-email'), site: document.getElementById('f-site'), message: document.getElementById('f-message') };
+  const errs = { type: document.getElementById('err-type'), business: document.getElementById('err-business'), email: document.getElementById('err-email'), site: document.getElementById('err-site'), message: document.getElementById('err-message') };
+  const currentKey = () => { const r = form.querySelector('input[name=project_type]:checked'); return r ? r.dataset.key : null; };
+
+  function applyType() {
+    const key = currentKey();
+    const t = TYPES[key];
+    const arrow = ' <span class="arrow" aria-hidden="true">→</span>';
+    if (!t) { submitBtn.innerHTML = 'Send enquiry' + arrow; return; }
+    document.getElementById('site-opt').textContent = t.siteNote;
+    f.site.required = !t.siteOptional;
+    f.message.required = t.msgRequired;
+    document.getElementById('msg-label').textContent = t.msgLabel;
+    document.getElementById('msg-opt').textContent = t.msgRequired ? '' : '(optional)';
+    f.message.placeholder = t.placeholder;
+    submitBtn.innerHTML = t.button + arrow;
+    errs.type.textContent = '';
+  }
+  radios.forEach(r => r.addEventListener('change', applyType));
+
+  // CTAs that preselect a project type
+  document.querySelectorAll('a[data-project]').forEach(a => a.addEventListener('click', () => {
+    const r = form.querySelector('input[data-key="' + a.dataset.project + '"]');
+    if (r) { r.checked = true; applyType(); }
+  }));
+
+  function setErr(name, msg) {
+    errs[name].textContent = msg;
+    const input = name === 'type' ? null : f[name];
+    if (input) { if (msg) input.setAttribute('aria-invalid', 'true'); else input.removeAttribute('aria-invalid'); }
+    return !msg;
+  }
+  function looksLikeSite(v) { return /^(https?:\/\/)?[^\s\/.]+(\.[^\s\/.]+)+(\/\S*)?$/i.test(v); }
+
+  function validate() {
+    const key = currentKey();
+    const t = TYPES[key];
+    const results = [
+      ['type', setErr('type', key ? '' : 'Choose what you need: a new website, a redesign or a custom web app.')],
+      ['business', setErr('business', f.business.value.trim() ? '' : 'Enter your business name.')],
+      ['email', setErr('email', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim()) ? '' : 'Enter a valid email address, like you@yourbusiness.com.au.')],
+      ['site', setErr('site', (() => {
+        const v = f.site.value.trim();
+        if (!v) return t && !t.siteOptional ? 'Enter your current website so I can redesign it.' : '';
+        return looksLikeSite(v) ? '' : 'Enter a web address, like yourbusiness.com.au.';
+      })())],
+      ['message', setErr('message', t && t.msgRequired && f.message.value.trim().length < 10 ? 'Tell me a little about what you need (a sentence or two is fine).' : '')]
+    ];
+    const firstBad = results.find(r => !r[1]);
+    if (firstBad) {
+      const el = firstBad[0] === 'type' ? radios[0] : f[firstBad[0]];
+      el.focus();
+      return false;
+    }
+    return true;
+  }
+  // Clear an error as soon as the field is fixed
+  ['business', 'email', 'site', 'message'].forEach(n => f[n].addEventListener('input', () => { if (errs[n].textContent) setErr(n, ''); }));
+
+  form.addEventListener('submit', e => {
     e.preventDefault();
     status.textContent = ''; status.className = 'form-status';
+    if (!validate()) return;
+    const t = TYPES[currentKey()];
+    subject.value = t.subject + ': ' + f.business.value.trim();
+    const btnHTML = submitBtn.innerHTML;
     submitBtn.disabled = true; submitBtn.textContent = 'Sending…';
     fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
-      .then(function(res){
+      .then(res => {
         if (res.ok) {
-          form.innerHTML = '<div class="form-done"><div class="tick" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5"><path d="m5 12 5 5L20 7"/></svg></div><h3>Got it, thanks!</h3><p>We’ll take a look at your current site and email you a link to your redesign.</p></div>';
-          form.querySelector('h3').setAttribute('tabindex', '-1');
-          form.querySelector('h3').focus();
+          const wrap = document.createElement('div'); wrap.className = 'form-done';
+          wrap.innerHTML = '<div class="tick" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#141A16" stroke-width="2.5"><path d="m5 12 5 5L20 7"/></svg></div><h3 tabindex="-1"></h3><p></p>';
+          wrap.querySelector('h3').textContent = t.doneTitle;
+          wrap.querySelector('p').textContent = t.doneText;
+          form.replaceChildren(wrap);
+          wrap.querySelector('h3').focus();
           return;
         }
-        return res.json().then(function(data){
-          var msg = (data && data.errors && data.errors.length) ? data.errors.map(function(x){ return x.message; }).join(' ') : '';
+        return res.json().catch(() => ({})).then(data => {
+          const msg = data && data.errors && data.errors.length ? data.errors.map(x => x.message).join(' ') : '';
           throw new Error(msg);
         });
       })
-      .catch(function(err){
+      .catch(err => {
         status.className = 'form-status error';
-        status.textContent = (err && err.message) ? err.message : 'Something went wrong. Please try again, or email hello@sprucestudio.com.au.';
-        submitBtn.disabled = false; submitBtn.innerHTML = btnLabel;
+        status.textContent = err && err.message ? err.message : 'Something went wrong. Please try again, or email hello@sprucestudio.com.au.';
+        submitBtn.disabled = false; submitBtn.innerHTML = btnHTML;
       });
   });
-})();
+}
 </script>
 </body>
 </html>
