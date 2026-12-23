@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | Spruce Studio</title>
+<meta name="description" content="Selected work by Spruce Studio: live websites, booking systems, a clinical laboratory quality-control application and website concepts, each with screenshots, a short case study and a link.">
+<link rel="canonical" href="https://www.sprucestudio.com.au/portfolio.html">
+<meta property="og:site_name" content="Spruce Studio">
+<meta property="og:title" content="Portfolio | Spruce Studio">
+<meta property="og:description" content="Live websites, booking systems and a clinical laboratory web app, with screenshots and links.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sprucestudio.com.au/portfolio.html">
+<meta name="theme-color" content="#C8F03C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='10' fill='%23C8F03C'/%3E%3Cpath d='M17 6 L24 15 H20.5 L26 23 H8 L13.5 15 H10 Z' fill='%23141A16'/%3E%3Crect x='15.5' y='23' width='3' height='5' fill='%23141A16'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lime:#C8F03C; --lime-soft:#EEF9C8; --ink:#141A16; --ink-2:#3A453D; --muted:#4A524C;
+  --paper:#F7F8F3; --line:#E1E5DA; --line-2:#D5DACE;
+  --shadow-sm:0 1px 2px rgba(20,26,22,.05),0 6px 18px rgba(20,26,22,.06);
+  --shadow-md:0 2px 4px rgba(20,26,22,.06),0 16px 36px rgba(20,26,22,.10);
+  --shadow-lg:0 4px 10px rgba(20,26,22,.06),0 30px 60px rgba(20,26,22,.14);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--ink)}
+img,svg{display:block}
+img{max-width:100%;height:auto}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:600;font-size:16px;min-height:46px;padding:12px 24px;border-radius:999px;text-decoration:none;cursor:pointer;border:1.5px solid var(--ink);transition:transform .25s var(--ease),box-shadow .25s var(--ease);white-space:nowrap}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-light{background:#fff;color:var(--ink)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,26,22,.18)}
+.btn .arrow{transition:transform .25s var(--ease)}
+.btn:hover .arrow{transform:translateX(3px)}
+.link{font-weight:600;text-decoration:none;background:linear-gradient(var(--lime),var(--lime)) 0 100%/100% 3px no-repeat;padding-bottom:2px;transition:background-size .3s var(--ease)}
+.link:hover{background-size:100% 100%}
+
+header.site{position:sticky;top:0;z-index:50;background:rgba(247,248,243,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #E3E7DC}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;letter-spacing:-.02em}
+.brand svg{transition:transform .35s var(--ease)}
+.brand:hover svg{transform:rotate(-8deg) scale(1.06)}
+.nav-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px;font-size:15px;font-weight:500}
+.nav-links a:not(.btn){color:var(--ink-2);text-decoration:none;background:linear-gradient(var(--lime),var(--lime)) 0 100%/0 3px no-repeat;padding:10px 0;transition:background-size .3s var(--ease)}
+.nav-links a:not(.btn):hover,.nav-links a[aria-current]{color:var(--ink);background-size:100% 3px}
+.nav-links .btn{min-height:44px;padding:10px 20px;font-size:15px}
+@media (max-width:640px){.nav-links{gap:4px 18px}.nav-links .hide-sm{display:none}}
+
+.intro{padding:72px 0 40px}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+h1{margin-top:14px;font-size:clamp(40px,5.2vw,68px);line-height:1.03;letter-spacing:-.035em;font-weight:800;max-width:900px}
+.mark{background:var(--lime);padding:0 .12em;border-radius:.14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.lead{margin-top:22px;font-size:19px;line-height:1.55;color:var(--muted);max-width:680px}
+.legend{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+.jump{margin-top:30px;display:flex;flex-wrap:wrap;gap:8px}
+.jump a{font-size:14px;font-weight:500;text-decoration:none;background:#fff;border:1px solid var(--line-2);border-radius:999px;padding:8px 14px;transition:border-color .2s,transform .2s var(--ease)}
+.jump a:hover{border-color:var(--ink);transform:translateY(-1px)}
+
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:5px 11px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;white-space:nowrap}
+.badge .d{width:7px;height:7px;border-radius:50%}
+.badge.live .d{background:#3E8E0B}
+.badge.dev .d{background:#C77700}
+.badge.idea .d{background:#8A948C}
+.badge.kind{border-color:var(--line-2);font-weight:500;color:var(--ink-2)}
+
+.group{padding:40px 0 16px}
+.group-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 32px;padding-bottom:20px;border-bottom:1.5px solid var(--ink);margin-bottom:8px}
+.group-head h2{font-size:clamp(28px,3vw,38px);letter-spacing:-.025em}
+.group-head p{max-width:520px;color:var(--muted);font-size:15.5px}
+
+.project{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:start;padding:52px 0;border-bottom:1px solid var(--line)}
+.project:last-child{border-bottom:0}
+@media (max-width:920px){.project{grid-template-columns:minmax(0,1fr);gap:28px;padding:40px 0}}
+
+.frame{position:relative;background:#fff;border:1.5px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-lg);margin:0;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.gallery:hover .frame{transform:translateY(-4px)}
+.frame .bar{display:flex;align-items:center;gap:6px;padding:9px 14px;background:#F0F2EC;border-bottom:1.5px solid var(--ink)}
+.frame .bar i{width:9px;height:9px;border-radius:50%;background:var(--ink)}
+.frame .bar span{margin-left:10px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:#fff;border:1px solid var(--line-2);border-radius:6px;padding:3px 10px;font-size:11.5px;color:var(--ink-2)}
+.frame img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left}
+.thumbs{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.thumbs button{padding:0;border:1.5px solid var(--line-2);border-radius:10px;overflow:hidden;background:#fff;cursor:pointer;width:104px;transition:border-color .2s,transform .2s var(--ease),box-shadow .2s}
+.thumbs button img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left}
+.thumbs button:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+.thumbs button[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 2px var(--lime)}
+.caption{margin-top:12px;font-size:13.5px;color:var(--muted);min-height:20px}
+
+.copy .badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.copy h3{font-size:clamp(26px,2.8vw,34px);letter-spacing:-.025em;line-height:1.08}
+.copy .where{margin-top:8px;color:var(--muted);font-size:15.5px}
+.four{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:0;border:1.5px solid var(--line);border-radius:18px;background:#fff;box-shadow:var(--shadow-sm);overflow:hidden}
+.four li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:15px 20px;border-top:1px solid var(--line);font-size:15.5px;line-height:1.55;color:var(--ink-2)}
+.four li:first-child{border-top:0}
+.four b{font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink);padding-top:3px}
+.four li.result{background:var(--lime-soft)}
+.four a{font-weight:600}
+@media (max-width:560px){.four li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.pending{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:#8A4B00;background:#FFF4DD;border:1px dashed #C77700;border-radius:8px;padding:3px 10px}
+
+/* Granja: booking-flow illustration until a real screenshot is supplied */
+.flow{background:#FBF7EE;padding:24px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;aspect-ratio:16/10}
+.flow-card{background:#fff;border:1px solid #E7DFCF;border-radius:14px;padding:16px;box-shadow:var(--shadow-sm);min-width:0}
+.flow-card small{display:block;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:#6E634E;margin-bottom:8px;font-weight:600}
+.flow-card h4{font:700 15px 'Bricolage Grotesque',sans-serif;margin:14px 0 8px}
+.slot{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;border:1px solid #E7DFCF;border-radius:9px;padding:8px 10px;margin-top:6px}
+.slot.on{border-color:#2F5D2A;background:#EFF6E8;font-weight:600}
+.slot em{font-style:normal;color:#5E5546;white-space:nowrap}
+.steps{display:flex;flex-direction:column;gap:9px}
+.step{display:flex;gap:10px;align-items:center;font-size:12.5px}
+.step i{flex:none;width:22px;height:22px;border-radius:50%;border:1.5px solid #2F5D2A;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;font-weight:700;color:#2F5D2A}
+.step.done i{background:#2F5D2A;color:#fff}
+.flow-cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.flow-cal span{aspect-ratio:1;border-radius:6px;background:#F1EBDF;font-size:10px;display:flex;align-items:center;justify-content:center;color:#5E5546}
+.flow-cal span.a{background:#E3F0D8;color:#2F5D2A}
+.flow-cal span.x{background:#F0DCD6;color:#8F3F30;text-decoration:line-through}
+.flow-cal span.s{background:#2F5D2A;color:#fff;font-weight:700}
+@media (max-width:600px){.flow{grid-template-columns:minmax(0,1fr);aspect-ratio:auto}.flow .hide-sm{display:none}}
+
+/* Relevance */
+.fit{padding:72px 0}
+.fit h2{font-size:clamp(30px,3.6vw,46px);letter-spacing:-.03em;line-height:1.06;max-width:780px;margin-top:12px}
+.fit-grid{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:18px}
+.fit-card{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:26px;box-shadow:var(--shadow-sm);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.fit-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md)}
+.fit-card h3{font-size:20px;margin-bottom:8px}
+.fit-card p{color:var(--muted);font-size:15px;line-height:1.55}
+.fit-card .from{margin-top:12px;font-size:13.5px;color:var(--ink-2)}
+.fit-card .from b{color:var(--ink)}
+
+/* About */
+.about{padding:24px 0 96px}
+.about-box{background:var(--lime);border:1.5px solid var(--ink);border-radius:28px;padding:clamp(28px,5vw,60px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:start}
+@media (max-width:900px){.about-box{grid-template-columns:minmax(0,1fr)}}
+.about-box h2{font-size:clamp(32px,4vw,52px);letter-spacing:-.03em;line-height:1.02;margin-top:10px}
+.about-box p{margin-top:16px;font-size:17px;line-height:1.6;max-width:620px}
+.contact{background:#fff;border:1.5px solid var(--ink);box-shadow:8px 8px 0 var(--ink);border-radius:20px;padding:26px;display:grid;gap:14px}
+.contact h3{font-size:20px}
+.contact dl{margin:0;display:grid;gap:12px}
+.contact dt{font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.contact dd{margin:2px 0 0;font-size:16px;font-weight:500;overflow-wrap:anywhere}
+.contact .btn{margin-top:6px;width:100%}
+
+footer{border-top:1px solid #E3E7DC;padding:36px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 24px;font-size:14px;color:var(--muted)}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--ink);text-decoration:underline}
+footer .brand{font-size:19px;color:var(--ink)}
+
+@media (max-width:600px){
+  .wrap{padding:0 20px}
+  .intro{padding:44px 0 24px}
+  .thumbs button{width:84px}
+}
+@media print{
+  header.site,.jump,.thumbs,.skip{display:none}
+  body{background:#fff}
+  .project{break-inside:avoid}
+  .frame{box-shadow:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <nav class="wrap nav" aria-label="Main">
+    <a href="index.html" class="brand" aria-label="Spruce Studio home">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#C8F03C"/><path d="M17 6 L24 15 H20.5 L26 23 H8 L13.5 15 H10 Z" fill="#141A16"/><rect x="15.5" y="23" width="3" height="5" fill="#141A16"/></svg>
+      Spruce Studio
+    </a>
+    <div class="nav-links">
+      <a href="index.html#services" class="hide-sm">Services</a>
+      <a href="portfolio.html" aria-current="page">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="index.html#start" class="btn btn-dark">Start a project</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="intro">
+  <div class="wrap">
+    <p class="eyebrow">Portfolio</p>
+    <h1>Websites, booking systems and <span class="mark">software for clinical work.</span></h1>
+    <p class="lead">Each project below shows the problem, what I built, the result and a link. Results are limited to what can be checked. Every project is labelled for what it is: live, in development, or a design concept.</p>
+    <div class="legend" aria-label="Status labels">
+      <span class="badge live"><span class="d" aria-hidden="true"></span>Live: online and in use</span>
+      <span class="badge dev"><span class="d" aria-hidden="true"></span>In development: working demo</span>
+      <span class="badge idea"><span class="d" aria-hidden="true"></span>Concept: design preview, not commissioned</span>
+    </div>
+    <nav class="jump" aria-label="Projects on this page">
+      <a href="#labsight">LabSight QC</a><a href="#granja">Granja de Luis</a><a href="#lsu">Lab Science Unfiltered</a><a href="#mel">Mel Auto Care</a><a href="#ambucore">Ambucore</a><a href="#casa">Casa Lucido</a><a href="#solara">Solara Sunset Villas</a><a href="#fit">Hospital relevance</a><a href="#about">About</a>
+    </nav>
+  </div>
+</section>
+
+<!-- LIVE AND IN DEVELOPMENT -->
+<section class="group" aria-labelledby="g1">
+  <div class="wrap">
+    <div class="group-head"><h2 id="g1">Live and in development</h2><p>Working software and websites I designed and built.</p></div>
+
+    <article class="project" id="labsight">
+      <div class="gallery" data-gallery>
+        <figure class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>LabSight QC</span></div>
+          <img data-main src="assets/work/labsight-dashboard.webp" width="1600" height="1000" alt="LabSight QC dashboard with today's QC runs, an assay status board and runs needing attention"></figure>
+        <div class="thumbs" role="group" aria-label="LabSight QC screenshots">
+          <button type="button" aria-pressed="true" data-src="assets/work/labsight-dashboard.webp" data-alt="LabSight QC dashboard with today's QC runs, an assay status board and runs needing attention" data-cap="Dashboard: today's runs and what needs attention."><img src="assets/work/labsight-dashboard.webp" width="1600" height="1000" alt="" loading="lazy"><span class="sr">Dashboard</span></button>
+          <button type="button" aria-pressed="false" data-src="assets/work/labsight-lj-chart.webp" data-alt="Levey–Jennings chart for two control levels over 90 days with calibration and reagent lot markers" data-cap="Levey–Jennings chart with calibration and reagent lot markers."><img src="assets/work/labsight-lj-chart.webp" width="1600" height="1000" alt="" loading="lazy"><span class="sr">Levey–Jennings chart</span></button>
+          <button type="button" aria-pressed="false" data-src="assets/work/labsight-review.webp" data-alt="QC review queue listing rejected runs with the Westgard rules that failed" data-cap="Review queue: rejected runs and the rules that failed."><img src="assets/work/labsight-review.webp" width="1600" height="1000" alt="" loading="lazy"><span class="sr">Review queue</span></button>
+          <button type="button" aria-pressed="false" data-src="assets/work/labsight-investigation.webp" data-alt="Investigation record for an ALT shift after a reagent lot change, with root cause, patient impact and sign-off status" data-cap="Investigation: root cause, patient impact and second-person sign-off."><img src="assets/work/labsight-investigation.webp" width="1600" height="1000" alt="" loading="lazy"><span class="sr">Investigation</span></button>
+          <button type="button" aria-pressed="false" data-src="assets/work/labsight-report.webp" data-alt="Monthly QC statistics report by analyte and control level" data-cap="Monthly QC statistics report, exportable to PDF and CSV."><img src="assets/work/labsight-report.webp" width="1600" height="1000" alt="" loading="lazy"><span class="sr">Monthly report</span></button>
+        </div>
+        <p class="caption" aria-live="polite">Dashboard: today's runs and what needs attention. All screenshots use invented demo data.</p>
+      </div>
+      <div class="copy">
+        <div class="badges"><span class="badge dev"><span class="d" aria-hidden="true"></span>In development</span><span class="badge kind">Clinical laboratory web app · own product</span></div>
+        <h3>LabSight QC</h3>
+        <p class="where">Quality-control software for clinical laboratories.</p>
+        <ul class="four">
+          <li><b>Problem</b><span>Daily QC review, rule failures, corrective actions and monthly reports are often spread across instruments, spreadsheets and paper.</span></li>
+          <li><b>What I built</b><span>A multi-site web app: QC entry with live Westgard rule checks, Levey–Jennings charts, a review queue, investigations with second-person sign-off, an audit trail and monthly reports.</span></li>
+          <li class="result"><b>Result</b><span>A working demo backed by 109 automated tests. On a test database of 5 million results, charts open in under a tenth of a second. Not yet used by any laboratory.</span></li>
+          <li><b>Link</b><span>Private demo, available on request.</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="project" id="granja">
+      <div class="gallery">
+        <figure class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>granjadeluis.com · Booking calendar</span></div>
+          <!-- TODO: replace with real screenshots of granjadeluis.com and the admin dashboard (demo data) -->
+          <div class="flow" role="img" aria-label="Illustration of the Granja de Luis booking flow: pick a date and time slot, send a reservation request, and the booking is confirmed once the deposit is received">
+            <div class="flow-card">
+              <small>Pick a date</small>
+              <div class="flow-cal" aria-hidden="true"><span>8</span><span class="a">9</span><span class="a">10</span><span class="x">11</span><span class="a">12</span><span class="x">13</span><span class="x">14</span><span class="a">15</span><span class="a">16</span><span class="s">17</span><span class="a">18</span><span class="a">19</span><span class="a">20</span><span class="x">21</span></div>
+              <h4>Booking time slot</h4>
+              <div class="slot"><span>Day tour</span><em>10am–6pm</em></div>
+              <div class="slot on"><span>Overnight</span><em>8pm–8am</em></div>
+              <div class="slot hide-sm"><span>22 hours</span><em>10am–8am</em></div>
+            </div>
+            <div class="flow-card hide-sm">
+              <small>Reservation status</small>
+              <div class="steps"><div class="step done"><i>✓</i>Request sent</div><div class="step done"><i>✓</i>Details emailed to guest</div><div class="step"><i>3</i>Deposit received</div><div class="step"><i>4</i>Booking confirmed</div></div>
+            </div>
+          </div>
+        </figure>
+        <p class="caption">Illustration of the booking flow, using the site's real time slots.</p>
+      </div>
+      <div class="copy">
+        <div class="badges"><span class="badge live"><span class="d" aria-hidden="true"></span>Live</span><span class="badge kind">Resort website + booking system</span></div>
+        <h3>Granja de Luis Cabins and Farm Stay</h3>
+        <p class="where">Sto. Tomas, Batangas, Philippines.</p>
+        <ul class="four">
+          <li><b>Problem</b><span>Guests needed to check open dates, choose a time slot and give their group details, and the owners needed to track deposits before confirming a booking.</span></li>
+          <li><b>What I built</b><span>A public website with an availability calendar and reservation form (day, overnight and 22-hour slots, guest, kid and pet counts, discount codes), plus a booking admin dashboard for confirming deposits.</span></li>
+          <li class="result"><b>Result</b><span>Live and taking reservation requests online.</span></li>
+          <li><b>Link</b><span><a href="https://granjadeluis.com/" target="_blank" rel="noopener">granjadeluis.com <span aria-hidden="true">↗</span><span class="sr"> (opens in a new tab)</span></a></span></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="project" id="lsu">
+      <div class="gallery">
+        <figure class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>labscienceunfiltered.com</span></div>
+          <img src="assets/work/lsu-home.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Lab Science Unfiltered homepage: Clinical laboratory science, explained"></figure>
+        <p class="caption">Homepage.</p>
+      </div>
+      <div class="copy">
+        <div class="badges"><span class="badge live"><span class="d" aria-hidden="true"></span>Live</span><span class="badge kind">Education platform · own project</span></div>
+        <h3>Lab Science Unfiltered</h3>
+        <p class="where">Clinical laboratory science lessons and practice quizzes.</p>
+        <ul class="four">
+          <li><b>Problem</b><span>Students and new laboratory scientists need clear explanations of the science behind results, and good practice questions are hard to find.</span></li>
+          <li><b>What I built</b><span>A database-backed learning site: structured lessons, practice quizzes scored on the server with explanations, per-topic results, and an admin area with draft, review and publish stages plus CSV/JSON import.</span></li>
+          <li class="result"><b>Result</b><span>Live, with every update to the code deployed automatically.</span></li>
+          <li><b>Link</b><span><a href="https://www.labscienceunfiltered.com" target="_blank" rel="noopener">labscienceunfiltered.com <span aria-hidden="true">↗</span><span class="sr"> (opens in a new tab)</span></a></span></li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- CONCEPTS -->
+<section class="group" aria-labelledby="g2">
+  <div class="wrap">
+    <div class="group-head"><h2 id="g2">Design concepts</h2><p>Previews built to show a business what its website could do. None of these were commissioned, and none are live.</p></div>
+
+    <article class="project" id="mel">
+      <div class="gallery" data-gallery>
+        <figure class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Mel Auto Care · concept</span></div>
+          <img data-main src="assets/work/mel-booking.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Booking form that asks the customer to choose one of four service centres, then a service, their car and a preferred day"></figure>
+        <div class="thumbs" role="group" aria-label="Mel Auto Care screenshots">
+          <button type="button" aria-pressed="true" data-src="assets/work/mel-booking.webp" data-alt="Booking form that asks the customer to choose one of four service centres, then a service, their car and a preferred day" data-cap="One booking form for four workshops."><img src="assets/work/mel-booking.webp" width="1600" height="1000" alt="" loading="lazy"><span class="sr">Booking form</span></button>
+          <button type="button" aria-pressed="false" data-src="assets/work/mel-auto-care.webp" data-alt="Homepage with a workshop picker showing address, phone number and opening hours" data-cap="Homepage with each workshop's address, phone and hours."><img src="assets/work/mel-auto-care.webp" width="1600" height="1000" alt="" loading="lazy"><span class="sr">Homepage</span></button>
+        </div>
+        <p class="caption" aria-live="polite">One booking form for four workshops.</p>
+      </div>
+      <div class="copy">
+        <div class="badges"><span class="badge idea"><span class="d" aria-hidden="true"></span>Concept</span><span class="badge kind">Multi-location booking</span></div>
+        <h3>Mel Auto Care</h3>
+        <p class="where">Car servicing business with four workshops, Melbourne and Geelong.</p>
+        <ul class="four">
+          <li><b>Problem</b><span>Customers of a four-workshop business need to book the right location and service without calling around.</span></li>
+          <li><b>What I built</b><span>A redesign concept with one booking form that sends each request to the chosen workshop, plus every workshop's address, hours and tap-to-call number.</span></li>
+          <li class="result"><b>Result</b><span>Design preview only. Not commissioned or live.</span></li>
+          <li><b>Link</b><span><span class="pending" data-todo="cloudflare-mel">Preview link to be added</span></span></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="project" id="ambucore">
+      <div class="gallery">
+        <figure class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Ambucore Ambulance Services · preview</span></div>
+          <img src="assets/work/ambucore.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Ambucore redesign preview: Professional ambulance care, right when it matters, with tap-to-call numbers"></figure>
+        <p class="caption">Homepage with tap-to-call numbers.</p>
+      </div>
+      <div class="copy">
+        <div class="badges"><span class="badge idea"><span class="d" aria-hidden="true"></span>Redesign preview</span><span class="badge kind">Healthcare services website</span></div>
+        <h3>Ambucore Ambulance Services</h3>
+        <p class="where">Ambulance and medical standby provider, Metro Manila.</p>
+        <ul class="four">
+          <li><b>Problem</b><span>People who need an ambulance or event medical standby need the right phone number and service details immediately, especially on a phone.</span></li>
+          <li><b>What I built</b><span>A redesign with tap-to-call numbers for each mobile network, clear service sections, and event standby and quote requests up front.</span></li>
+          <li class="result"><b>Result</b><span>Redesign preview. Not yet live.</span></li>
+          <li><b>Link</b><span><span class="pending" data-todo="cloudflare-ambucore">Preview link to be added</span></span></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="project" id="casa">
+      <div class="gallery" data-gallery>
+        <figure class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Casa Lucido · concept</span></div>
+          <img data-main src="assets/work/casa-booking.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Event booking calendar with a reservation form, estimated total and a choice of deposit payment by GCash, Maya or card"></figure>
+        <div class="thumbs" role="group" aria-label="Casa Lucido screenshots">
+          <button type="button" aria-pressed="true" data-src="assets/work/casa-booking.webp" data-alt="Event booking calendar with a reservation form, estimated total and a choice of deposit payment by GCash, Maya or card" data-cap="Booking calendar, price estimate and deposit choice."><img src="assets/work/casa-booking.webp" width="1600" height="1000" alt="" loading="lazy"><span class="sr">Booking</span></button>
+          <button type="button" aria-pressed="false" data-src="assets/work/casa-hero.webp" data-alt="Casa Lucido events place homepage" data-cap="Homepage."><img src="assets/work/casa-hero.webp" width="1600" height="1000" alt="" loading="lazy"><span class="sr">Homepage</span></button>
+        </div>
+        <p class="caption" aria-live="polite">Booking calendar, price estimate and deposit choice. Prices and dates are placeholders.</p>
+      </div>
+      <div class="copy">
+        <div class="badges"><span class="badge idea"><span class="d" aria-hidden="true"></span>Concept</span><span class="badge kind">Event venue booking</span></div>
+        <h3>Casa Lucido Events Place</h3>
+        <p class="where">Events venue, Tanauan, Batangas.</p>
+        <ul class="four">
+          <li><b>Problem</b><span>An events venue needs clients to see open dates, estimate the cost of a package and reserve a date with a deposit.</span></li>
+          <li><b>What I built</b><span>A one-page concept with a booking calendar, live price estimate, deposit choice (GCash, Maya or card) and an email confirmation step, working as a front-end demo.</span></li>
+          <li class="result"><b>Result</b><span>Design preview only. Nothing is sent or charged. Not commissioned or live.</span></li>
+          <li><b>Link</b><span><span class="pending" data-todo="cloudflare-casa">Preview link to be added</span></span></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="project" id="solara">
+      <div class="gallery" data-gallery>
+        <figure class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Solara Sunset Villas · concept</span></div>
+          <img data-main src="assets/work/solara-booking.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Villa availability calendar with a booking request form"></figure>
+        <div class="thumbs" role="group" aria-label="Solara Sunset Villas screenshots">
+          <button type="button" aria-pressed="true" data-src="assets/work/solara-booking.webp" data-alt="Villa availability calendar with a booking request form" data-cap="Availability calendar and booking request."><img src="assets/work/solara-booking.webp" width="1600" height="1000" alt="" loading="lazy"><span class="sr">Booking</span></button>
+          <button type="button" aria-pressed="false" data-src="assets/work/solara-hero.webp" data-alt="Solara Sunset Villas homepage: Your own private villa, your own pool" data-cap="Homepage."><img src="assets/work/solara-hero.webp" width="1600" height="1000" alt="" loading="lazy"><span class="sr">Homepage</span></button>
+        </div>
+        <p class="caption" aria-live="polite">Availability calendar and booking request.</p>
+      </div>
+      <div class="copy">
+        <div class="badges"><span class="badge idea"><span class="d" aria-hidden="true"></span>Concept</span><span class="badge kind">Accommodation booking</span></div>
+        <h3>Solara Sunset Villas</h3>
+        <p class="where">Private pool villas.</p>
+        <ul class="four">
+          <li><b>Problem</b><span>Guests want to see which dates are free and what a stay will cost before they enquire.</span></li>
+          <li><b>What I built</b><span>A concept site with an availability calendar, live price estimate and a down-payment choice, working as a front-end demo.</span></li>
+          <li class="result"><b>Result</b><span>Design preview only. Nothing is sent or charged. Not commissioned or live.</span></li>
+          <li><b>Link</b><span><span class="pending" data-todo="cloudflare-solara">Preview link to be added</span></span></li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- RELEVANCE -->
+<section class="fit" id="fit">
+  <div class="wrap">
+    <p class="eyebrow">For hospitals</p>
+    <h2>The same building blocks a hospital website needs.</h2>
+    <div class="fit-grid">
+      <article class="fit-card"><h3>Appointment booking</h3><p>Calendars with live availability, time slots, request forms and confirmations.</p><p class="from">Shown in <b>Granja de Luis</b>, <b>Casa Lucido</b> and <b>Solara</b>.</p></article>
+      <article class="fit-card"><h3>Routing to the right department</h3><p>One form that sends each request to the right location or team.</p><p class="from">Shown in <b>Mel Auto Care</b>.</p></article>
+      <article class="fit-card"><h3>Queues, dashboards and review</h3><p>Status boards, work queues and reports that staff check every day.</p><p class="from">Shown in <b>LabSight QC</b>.</p></article>
+      <article class="fit-card"><h3>Care with clinical information</h3><p>Sign-off steps, an audit trail of every change, and demos that only use invented data.</p><p class="from">Shown in <b>LabSight QC</b>.</p></article>
+      <article class="fit-card"><h3>Content staff can manage</h3><p>An admin area where content is drafted, reviewed and published without a developer.</p><p class="from">Shown in <b>Lab Science Unfiltered</b>.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-box">
+      <div>
+        <p class="eyebrow" style="color:var(--ink)">About</p>
+        <h2>Orville Malijan</h2>
+        <p>I'm a Medical Laboratory Scientist with nearly 20 years' experience in clinical laboratories, specialising in clinical biochemistry, laboratory automation, quality control and method validation. I founded Spruce Studio to build websites and web applications for businesses, with practical systems grounded in how healthcare teams actually work.</p>
+        <p>Based in Melbourne, Australia, and available for projects in Australia and the Philippines.</p>
+      </div>
+      <aside class="contact" aria-labelledby="contact-title">
+        <h3 id="contact-title">Contact</h3>
+        <dl>
+          <div><dt>Email</dt><dd><a href="mailto:hello@sprucestudio.com.au">hello@sprucestudio.com.au</a></dd></div>
+          <div><dt>Phone</dt><dd><span class="pending" data-todo="phone">Phone number to be added</span></dd></div>
+          <div><dt>Website</dt><dd><a href="https://www.sprucestudio.com.au/">sprucestudio.com.au</a></dd></div>
+          <div><dt>ABN</dt><dd>21 654 975 094</dd></div>
+        </dl>
+        <a href="index.html#start" class="btn btn-dark">Start a project <span class="arrow" aria-hidden="true">→</span></a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="index.html" class="brand"><svg width="26" height="26" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#C8F03C"/><path d="M17 6 L24 15 H20.5 L26 23 H8 L13.5 15 H10 Z" fill="#141A16"/><rect x="15.5" y="23" width="3" height="5" fill="#141A16"/></svg>Spruce Studio</a>
+    <span>Screenshots of dashboards use invented demo data. Concepts are design previews, not client work.</span>
+    <span><a href="privacy.html">Privacy</a> · © <span id="year">2026</span> Spruce Studio</span>
+  </div>
+</footer>
+
+<script>
+{
+  document.querySelectorAll('[data-gallery]').forEach(g => {
+    const main = g.querySelector('[data-main]');
+    const cap = g.querySelector('.caption');
+    const btns = g.querySelectorAll('.thumbs button');
+    const note = cap.textContent.includes('demo data') ? ' All screenshots use invented demo data.' : '';
+    btns.forEach(b => b.addEventListener('click', () => {
+      main.src = b.dataset.src; main.alt = b.dataset.alt;
+      cap.textContent = b.dataset.cap + note;
+      btns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    }));
+  });
+  document.getElementById('year').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
