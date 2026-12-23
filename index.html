@@ -171,6 +171,13 @@ h2{margin:12px 0 18px;font-size:clamp(34px,4.2vw,54px);line-height:1.05;letter-s
   .pbh div{grid-template-columns:minmax(0,1fr);gap:2px}
 }
 
+.duo{position:relative;padding-bottom:30px}
+.phone{position:absolute;left:-16px;bottom:0;width:22%;margin:0;background:#fff;border:1.5px solid var(--ink);border-radius:26px;padding:5px;box-shadow:var(--shadow-lg);z-index:2;transition:transform .4s var(--ease)}
+.phone img{border-radius:20px;width:100%;aspect-ratio:390/844;object-fit:cover;object-position:top}
+.duo:hover .phone{transform:translateY(-8px) rotate(-1deg)}
+.hero-visual .hero-phone{left:-28px;right:auto;bottom:0;width:27%;transform:rotate(-3deg)}
+.hero-visual:hover .hero-phone{transform:rotate(-1deg) translateY(-6px)}
+@media (max-width:600px){.phone{width:28%;left:-6px}.hero-visual .hero-phone{left:-6px;width:32%}}
 /* Granja booking-flow illustration (no screenshot yet) */
 .flow{background:#FBF7EE;padding:26px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;aspect-ratio:16/10}
 .flow-card{background:#fff;border:1px solid #E7DFCF;border-radius:14px;padding:16px;box-shadow:var(--shadow-sm);min-width:0}
@@ -398,11 +405,8 @@ footer .brand{font-size:20px;color:var(--ink)}
         <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>LabSight QC · Dashboard</span></div>
         <img src="assets/work/labsight-dashboard.webp" width="1600" height="1000" alt="LabSight QC dashboard showing today's QC runs, a status board for each assay and a list of runs that need attention" fetchpriority="high">
       </figure>
-      <figure class="frame float" style="margin:0">
-        <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Booking calendar</span></div>
-        <img src="assets/work/solara-booking.webp" width="1600" height="1000" alt="A booking calendar with available dates and a booking request form">
-      </figure>
-      <p class="shot-caption">Real screenshots · demo data</p>
+      <figure class="phone hero-phone"><img src="assets/work/granja-mobile.webp" width="780" height="1688" alt="Granja de Luis cabin booking website on a phone"></figure>
+      <p class="shot-caption">Real screenshots · LabSight uses demo data</p>
     </div>
   </div>
 </section>
@@ -468,34 +472,12 @@ footer .brand{font-size:20px;color:var(--ink)}
 
     <!-- Granja de Luis -->
     <article class="case" id="work-granja">
-      <div class="case-media">
+      <div class="case-media duo">
         <figure class="frame" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>granjadeluis.com · Booking calendar</span></div>
-          <!-- TODO: replace this illustration with a real screenshot of granjadeluis.com (and, if possible, the admin dashboard with demo data) -->
-          <div class="flow" role="img" aria-label="Illustration of the Granja de Luis booking flow: pick a date and time slot, send a reservation request, then the booking is confirmed once the deposit is received">
-            <div class="flow-card">
-              <small>Pick a date</small>
-              <div class="flow-cal" aria-hidden="true">
-                <span>8</span><span class="a">9</span><span class="a">10</span><span class="x">11</span><span class="a">12</span><span class="x">13</span><span class="x">14</span>
-                <span class="a">15</span><span class="a">16</span><span class="s">17</span><span class="a">18</span><span class="a">19</span><span class="a">20</span><span class="x">21</span>
-              </div>
-              <h4 style="margin-top:14px">Booking time slot</h4>
-              <div class="slot"><span>Day tour</span><em>10am–6pm</em></div>
-              <div class="slot on"><span>Overnight</span><em>8pm–8am</em></div>
-              <div class="slot hide-sm"><span>22 hours</span><em>10am–8am</em></div>
-            </div>
-            <div class="flow-card hide-sm">
-              <small>Reservation status</small>
-              <div class="steps">
-                <div class="step done"><i>✓</i>Request sent</div>
-                <div class="step done"><i>✓</i>Details emailed to guest</div>
-                <div class="step"><i>3</i>Deposit received</div>
-                <div class="step"><i>4</i>Booking confirmed</div>
-              </div>
-            </div>
-          </div>
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>granjadeluis.com</span></div>
+          <img src="assets/work/granja-desktop.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Granja de Luis homepage on desktop: an A-frame cabin with Book now and View gallery buttons">
         </figure>
-        <p class="media-note">Illustration of the booking flow. Screenshot to follow.</p>
+        <figure class="phone"><img src="assets/work/granja-mobile.webp" width="780" height="1688" loading="lazy" decoding="async" alt="Granja de Luis homepage on a phone"></figure>
       </div>
       <div>
         <div class="badges"><span class="badge live"><span class="d" aria-hidden="true"></span>Live</span><span class="badge kind">Resort website + booking system</span></div>
@@ -572,6 +554,7 @@ footer .brand{font-size:20px;color:var(--ink)}
           <div class="badges"><span class="badge idea"><span class="d" aria-hidden="true"></span>Redesign preview</span></div>
           <h4>Ambucore Ambulance Services</h4>
           <p>A clearer site for an ambulance and medical standby provider in Metro Manila: tap-to-call numbers for every network, event standby and quote requests up front.</p>
+          <p style="margin-top:auto;padding-top:6px"><a class="link" href="https://ambucore-website.ormalijan-5df.workers.dev" target="_blank" rel="noopener">View preview <span aria-hidden="true">↗</span><span style="position:absolute;left:-9999px"> (opens in a new tab)</span></a></p>
         </div>
       </article>
       <article class="card concept">
@@ -580,14 +563,7 @@ footer .brand{font-size:20px;color:var(--ink)}
           <div class="badges"><span class="badge idea"><span class="d" aria-hidden="true"></span>Redesign concept</span></div>
           <h4>Mel Auto Care</h4>
           <p>Four workshops, one site: a single booking form that routes each request to the right workshop, with tap-to-call numbers, hours and directions for every location.</p>
-        </div>
-      </article>
-      <article class="card concept">
-        <figure class="frame" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Solara Sunset Villas</span></div><img src="assets/work/solara-hero.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Solara Sunset Villas concept: Your own private villa, your own pool"></figure>
-        <div class="body">
-          <div class="badges"><span class="badge idea"><span class="d" aria-hidden="true"></span>Booking concept</span></div>
-          <h4>Solara Sunset Villas</h4>
-          <p>A pool-villa site with an availability calendar, live price estimate and down-payment choice. A front-end demo: nothing is sent or charged.</p>
+          <p style="margin-top:auto;padding-top:6px"><a class="link" href="https://mel-auto-care.ormalijan-5df.workers.dev" target="_blank" rel="noopener">View preview <span aria-hidden="true">↗</span><span style="position:absolute;left:-9999px"> (opens in a new tab)</span></a></p>
         </div>
       </article>
     </div>

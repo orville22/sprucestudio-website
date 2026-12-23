@@ -111,6 +111,12 @@ h1{margin-top:14px;font-size:clamp(40px,5.2vw,68px);line-height:1.03;letter-spac
 .pending{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:#8A4B00;background:#FFF4DD;border:1px dashed #C77700;border-radius:8px;padding:3px 10px}
 
 /* Granja: booking-flow illustration until a real screenshot is supplied */
+.duo{position:relative;padding-bottom:28px}
+.phone{position:absolute;left:-14px;bottom:0;width:22%;margin:0;background:#fff;border:1.5px solid var(--ink);border-radius:26px;padding:5px;box-shadow:var(--shadow-lg);transition:transform .4s var(--ease)}
+.phone img{border-radius:20px;width:100%;aspect-ratio:390/844;object-fit:cover;object-position:top}
+.duo:hover .phone{transform:translateY(-8px) rotate(-1deg)}
+.duo .caption{margin-top:16px;padding-left:26%}
+@media (max-width:600px){.phone{width:28%;left:-6px}}
 .flow{background:#FBF7EE;padding:24px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;aspect-ratio:16/10}
 .flow-card{background:#fff;border:1px solid #E7DFCF;border-radius:14px;padding:16px;box-shadow:var(--shadow-sm);min-width:0}
 .flow-card small{display:block;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:#6E634E;margin-bottom:8px;font-weight:600}
@@ -204,7 +210,7 @@ footer .brand{font-size:19px;color:var(--ink)}
       <span class="badge idea"><span class="d" aria-hidden="true"></span>Concept: design preview, not commissioned</span>
     </div>
     <nav class="jump" aria-label="Projects on this page">
-      <a href="#labsight">LabSight QC</a><a href="#granja">Granja de Luis</a><a href="#lsu">Lab Science Unfiltered</a><a href="#mel">Mel Auto Care</a><a href="#ambucore">Ambucore</a><a href="#solara">Solara Sunset Villas</a><a href="#fit">Hospital relevance</a><a href="#about">About</a>
+      <a href="#labsight">LabSight QC</a><a href="#granja">Granja de Luis</a><a href="#lsu">Lab Science Unfiltered</a><a href="#mel">Mel Auto Care</a><a href="#ambucore">Ambucore</a><a href="#fit">Hospital relevance</a><a href="#about">About</a>
     </nav>
   </div>
 </section>
@@ -241,25 +247,11 @@ footer .brand{font-size:19px;color:var(--ink)}
     </article>
 
     <article class="project" id="granja">
-      <div class="gallery">
-        <figure class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>granjadeluis.com · Booking calendar</span></div>
-          <!-- TODO: replace with real screenshots of granjadeluis.com and the admin dashboard (demo data) -->
-          <div class="flow" role="img" aria-label="Illustration of the Granja de Luis booking flow: pick a date and time slot, send a reservation request, and the booking is confirmed once the deposit is received">
-            <div class="flow-card">
-              <small>Pick a date</small>
-              <div class="flow-cal" aria-hidden="true"><span>8</span><span class="a">9</span><span class="a">10</span><span class="x">11</span><span class="a">12</span><span class="x">13</span><span class="x">14</span><span class="a">15</span><span class="a">16</span><span class="s">17</span><span class="a">18</span><span class="a">19</span><span class="a">20</span><span class="x">21</span></div>
-              <h4>Booking time slot</h4>
-              <div class="slot"><span>Day tour</span><em>10am–6pm</em></div>
-              <div class="slot on"><span>Overnight</span><em>8pm–8am</em></div>
-              <div class="slot hide-sm"><span>22 hours</span><em>10am–8am</em></div>
-            </div>
-            <div class="flow-card hide-sm">
-              <small>Reservation status</small>
-              <div class="steps"><div class="step done"><i>✓</i>Request sent</div><div class="step done"><i>✓</i>Details emailed to guest</div><div class="step"><i>3</i>Deposit received</div><div class="step"><i>4</i>Booking confirmed</div></div>
-            </div>
-          </div>
-        </figure>
-        <p class="caption">Illustration of the booking flow, using the site's real time slots.</p>
+      <div class="gallery duo">
+        <figure class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>granjadeluis.com</span></div>
+          <img src="assets/work/granja-desktop.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Granja de Luis homepage on desktop: an A-frame cabin with Book now and View gallery buttons"></figure>
+        <figure class="phone"><img src="assets/work/granja-mobile.webp" width="780" height="1688" loading="lazy" decoding="async" alt="Granja de Luis homepage on a phone, with a Check availability button"></figure>
+        <p class="caption">Live site on desktop and mobile.</p>
       </div>
       <div class="copy">
         <div class="badges"><span class="badge live"><span class="d" aria-hidden="true"></span>Live</span><span class="badge kind">Resort website + booking system</span></div>
@@ -367,28 +359,7 @@ footer .brand{font-size:19px;color:var(--ink)}
     </article>
     -->
 
-    <article class="project" id="solara">
-      <div class="gallery" data-gallery>
-        <figure class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Solara Sunset Villas · concept</span></div>
-          <img data-main src="assets/work/solara-booking.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Villa availability calendar with a booking request form"></figure>
-        <div class="thumbs" role="group" aria-label="Solara Sunset Villas screenshots">
-          <button type="button" aria-pressed="true" data-src="assets/work/solara-booking.webp" data-alt="Villa availability calendar with a booking request form" data-cap="Availability calendar and booking request."><img src="assets/work/solara-booking.webp" width="1600" height="1000" alt="" loading="lazy"><span class="sr">Booking</span></button>
-          <button type="button" aria-pressed="false" data-src="assets/work/solara-hero.webp" data-alt="Solara Sunset Villas homepage: Your own private villa, your own pool" data-cap="Homepage."><img src="assets/work/solara-hero.webp" width="1600" height="1000" alt="" loading="lazy"><span class="sr">Homepage</span></button>
-        </div>
-        <p class="caption" aria-live="polite">Availability calendar and booking request.</p>
-      </div>
-      <div class="copy">
-        <div class="badges"><span class="badge idea"><span class="d" aria-hidden="true"></span>Concept</span><span class="badge kind">Accommodation booking</span></div>
-        <h3>Solara Sunset Villas</h3>
-        <p class="where">Private pool villas.</p>
-        <ul class="four">
-          <li><b>Problem</b><span>Guests want to see which dates are free and what a stay will cost before they enquire.</span></li>
-          <li><b>What I built</b><span>A concept site with an availability calendar, live price estimate and a down-payment choice, working as a front-end demo.</span></li>
-          <li class="result"><b>Result</b><span>Design preview only. Nothing is sent or charged. Not commissioned or live.</span></li>
-          <li><b>Link</b><span>Preview available on request.</span></li>
-        </ul>
-      </div>
-    </article>
+
   </div>
 </section>
 
@@ -398,7 +369,7 @@ footer .brand{font-size:19px;color:var(--ink)}
     <p class="eyebrow">For hospitals</p>
     <h2>The same building blocks a hospital website needs.</h2>
     <div class="fit-grid">
-      <article class="fit-card"><h3>Appointment booking</h3><p>Calendars with live availability, time slots, request forms and confirmations.</p><p class="from">Shown in <b>Granja de Luis</b> and <b>Solara</b>.</p></article>
+      <article class="fit-card"><h3>Appointment booking</h3><p>Calendars with live availability, time slots, request forms and confirmations.</p><p class="from">Shown in <b>Granja de Luis</b>.</p></article>
       <article class="fit-card"><h3>Routing to the right department</h3><p>One form that sends each request to the right location or team.</p><p class="from">Shown in <b>Mel Auto Care</b>.</p></article>
       <article class="fit-card"><h3>Queues, dashboards and review</h3><p>Status boards, work queues and reports that staff check every day.</p><p class="from">Shown in <b>LabSight QC</b>.</p></article>
       <article class="fit-card"><h3>Care with clinical information</h3><p>Sign-off steps, an audit trail of every change, and demos that only use invented data.</p><p class="from">Shown in <b>LabSight QC</b>.</p></article>
